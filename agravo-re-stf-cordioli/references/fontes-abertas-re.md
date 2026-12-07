@@ -1,4 +1,4 @@
-<!-- Arquivo de consulta da skill agravo-re-stf-br. Ler quando o SKILL.md mandar (§ 15). -->
+<!-- Arquivo de consulta da skill agravo-re-stf-cordioli. Ler quando o SKILL.md mandar (§ 15). -->
 
 # Fontes abertas sobre recurso extraordinário e agravo: o que cada uma acrescenta ao método, e como creditá-las
 

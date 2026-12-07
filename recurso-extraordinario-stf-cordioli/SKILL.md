@@ -14,9 +14,9 @@ metadata:
 
 Autor: Fernando Cordioli Garcia; licença Creative Commons Atribuição 4.0 Internacional (arquivo LICENSE do repositório).
 
-**Quando se aplica:** a todo recurso extraordinário — RE — ao STF, às contra-razões de RE e à petição dirigida ao Relator do RE. O agravo contra a inadmissão do RE (art. 1.042 do CPC) segue a `agravo-re-stf-br`, publicada no mesmo repositório.
+**Quando se aplica:** a todo recurso extraordinário — RE — ao STF, às contra-razões de RE e à petição dirigida ao Relator do RE. O agravo contra a inadmissão do RE (art. 1.042 do CPC) segue a `agravo-re-stf-cordioli`, publicada no mesmo repositório.
 
-**Lê-se junto com:** a `agravo-re-stf-br` (leitura dos autos, súmulas defensivas, fontes abertas) e o arquivo `references/discurso-juridico.md` desta skill (oração, conjugação, voz e posição da parte). No que é próprio do RE, vale esta skill. A ortografia dos arquivos é a anterior ao Acordo Ortográfico de 1990 (idéia, seqüência, vôo); a peça pode seguir a ortografia que o signatário adotar.
+**Lê-se junto com:** a `agravo-re-stf-cordioli` (leitura dos autos, súmulas defensivas, fontes abertas) e o arquivo `references/discurso-juridico.md` desta skill (oração, conjugação, voz e posição da parte). No que é próprio do RE, vale esta skill. A ortografia dos arquivos é a anterior ao Acordo Ortográfico de 1990 (idéia, seqüência, vôo); a peça pode seguir a ortografia que o signatário adotar.
 
 ## 1. Ordem de trabalho antes da primeira linha
 
@@ -65,7 +65,7 @@ Motivo: a razão que se ocupa de pormenores sem natureza constitucional repete-s
 
 **A medir antes de redigir o capítulo:** o precedente do STF sobre a hierarquia dos tratados de Direitos Humanos não aprovados pelo rito do § 3º do art. 5º. Até 11/11/2026 ele não foi lido na fonte, e por isso esta skill não o cita.
 
-Motivo: o tratado posto em nota de rodapé deixa sem desenvolvimento a violação de Direitos Humanos. A skill do agravo (`agravo-re-stf-br`, arquivo `references/merito-e-redacao.md`, seção 9) trata a convencionalidade de outro modo, como registro de esgotamento, porque no agravo o tratado não é argumento de mérito.
+Motivo: o tratado posto em nota de rodapé deixa sem desenvolvimento a violação de Direitos Humanos. A skill do agravo (`agravo-re-stf-cordioli`, arquivo `references/merito-e-redacao.md`, seção 9) trata a convencionalidade de outro modo, como registro de esgotamento, porque no agravo o tratado não é argumento de mérito.
 
 ### 2.5. Cabimento e prequestionamento
 
@@ -136,7 +136,7 @@ Prazo, preparo, efeito suspensivo, juízo de admissibilidade na origem, entrada 
 
 ## 9. Fontes e crédito
 
-Vale a seção "Fontes, crédito e tendência" da `agravo-re-stf-br`. A peça só cita precedente lido no inteiro teor ou na ementa oficial, com classe, número, órgão, Relator e data. O portal do STF recusa leitor automático de páginas e se abre em navegador comum.
+Vale a seção "Fontes, crédito e tendência" da `agravo-re-stf-cordioli`. A peça só cita precedente lido no inteiro teor ou na ementa oficial, com classe, número, órgão, Relator e data. O portal do STF recusa leitor automático de páginas e se abre em navegador comum.
 
 ## 10. Decisão que declara o que impede o julgamento do mérito: só se aponta com prova
 

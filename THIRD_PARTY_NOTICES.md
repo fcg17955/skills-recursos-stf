@@ -4,7 +4,7 @@ As duas skills aproveitam as obras e a skill abaixo. Cada uma é citada no arqui
 
 ## Skill aproveitada, sob licença MIT
 
-A skill `agravo-re-stf-br` aproveitou, reescritas e conferidas, a lista de erros que custam a inadmissão e as formalidades do recurso extraordinário da skill "recurso-extraordinario" da coleção LegalSkillsBR, de Gabriel Ramos, publicada em https://github.com/prof-ramos/skills/blob/main/legalbr/forma/recurso-extraordinario/SKILL.md. A licença MIT dessa skill exige que o aviso abaixo acompanhe as cópias:
+A skill `agravo-re-stf-cordioli` aproveitou, reescritas e conferidas, a lista de erros que custam a inadmissão e as formalidades do recurso extraordinário da skill "recurso-extraordinario" da coleção LegalSkillsBR, de Gabriel Ramos, publicada em https://github.com/prof-ramos/skills/blob/main/legalbr/forma/recurso-extraordinario/SKILL.md. A licença MIT dessa skill exige que o aviso abaixo acompanhe as cópias:
 
 ```
 MIT License
