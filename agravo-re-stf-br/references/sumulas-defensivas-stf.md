@@ -194,7 +194,7 @@ O Tema 339 reconheceu a repercussão geral — existe para proteger o recorrente
 ### Grupo G — Ausência de tópico formal de repercussão geral
 
 O RE precisa conter, em tópico próprio e fundamentado, a demonstração da repercussão geral (art. 1.035, §2º, CPC; RISTF art. 327). Se o tópico faltar ou for genérico, essa é a inadmissão. A estrutura correta:
-1. **Enuncie a tese** no formato usado pelo STF: *"Saber se [conduta específica], à luz do art. [X] da CR, configura [violação] e gera [consequência]."*
+1. **Enuncie a tese** no formato usado pelo STF: *"Saber se [conduta específica], à luz do art. [X] da CR, configura [violação] e gera [conseqüência]."*
 2. **Demonstre a transcendência:** a tese vai além do caso — afeta número relevante de jurisdicionados, envolve questão institucional, ou o acórdão contraria súmula ou jurisprudência dominante do STF (art. 1.035, §3º, I — repercussão geral presumida nesse caso).
 3. **Verifique a ausência de tese fixada:** se o STF já negou repercussão geral ao tema, o caminho é distinguishing, não novo pedido de reconhecimento.
 
