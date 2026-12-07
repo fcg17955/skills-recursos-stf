@@ -18,6 +18,16 @@ Cada SKILL.md traz o método e remete aos arquivos da pasta `references`, que o 
 python scripts/conferir_quadro_de_prova.py quadro.md --autos pasta_dos_textos_extraidos
 ```
 
+O programa está nas duas pastas, em cópias idênticas, para que cada skill funcione sozinha quando instalada sem a outra.
+
+## Sigilo dos autos
+
+O programa roda só no computador de quem o usa: lê o quadro e a pasta dos textos extraídos dos autos, não grava nem altera arquivo, não se conecta à internet e não envia a ninguém o conteúdo do processo. O que o assistente de inteligência artificial faz com os autos que recebe depende do serviço contratado e da configuração da conta, e não destas skills; quem trabalha com processo sob Segredo de Justiça confere essas condições antes de entregar os autos ao assistente.
+
+## Versões
+
+O arquivo `CHANGELOG.md` registra, por versão, a data, o que mudou nas skills e no programa e a data em que as fontes foram relidas.
+
 ## Como instalar
 
 As duas skills se completam e se instalam juntas.
