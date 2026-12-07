@@ -8,7 +8,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# Agravo em Recurso Extraordinário — Método de Trabalho
+# Agravo em recurso extraordinário — método de trabalho
 
 > **Aviso.** Esta skill pressupõe a leitura integral dos autos, antes de qualquer diagnóstico ou linha da peça, e a conferência da peça por advogado regularmente inscrito na Ordem dos Advogados do Brasil — OAB antes do protocolo. Ela orienta o método de trabalho e não substitui o advogado, não garante resultado e não dispensa conferir, na fonte oficial e na data do uso, cada lei, súmula, tema e precedente que cita, porque o texto e a jurisprudência mudam depois da última leitura registrada aqui.
 
@@ -16,11 +16,11 @@ Autor: Fernando Cordioli Garcia; licença Creative Commons Atribuição 4.0 Inte
 
 > **Navegador.** Página com desafio anti-robô (Cloudflare Turnstile, hCaptcha ou reCAPTCHA), como o portal do STF, o eproc, o PJe, o DJe e o gov.br, abre-se em navegador comum, com a sessão do usuário. Leitor automático de páginas costuma ser recusado, e o navegador embutido de alguns aplicativos de assistente caiu ao carregar página que sonda WebGL (relato público: issue `anthropics/claude-code#80444`).
 
-**Recurso extraordinário:** a interposição e as razões do RE, as contra-razões e o memorial ao Relator seguem a skill `recurso-extraordinario-stf-cordioli`, publicada no mesmo repositório; esta skill rege o agravo contra a inadmissão.
+**Recurso extraordinário:** a interposição e as razões do RE e as contra-razões seguem a skill `recurso-extraordinario-stf-cordioli`, publicada no mesmo repositório; esta skill rege o agravo contra a inadmissão.
 
 Aplica-se ao ARE contra inadmissão de RE proveniente de qualquer tribunal: TJ, TRF,
-TRT, TRE, STJ, TST, TSE ou turma recursal (JEF ou JEC). A peça resolve dois
-problemas sequenciais: (1) vencer a barreira da admissibilidade defensiva; (2)
+TRT, TRE, STJ, TST, TSE ou Turma Recursal (JEF ou JEC). A peça resolve dois
+problemas seqüenciais: (1) vencer a barreira da admissibilidade defensiva; (2)
 demonstrar a violação constitucional de fundo. Nenhum pode ser sacrificado ao outro.
 
 **Regra de ordem absoluta:** se o usuário trouxer PDFs dos autos, execute a Seção 1 antes de qualquer outra ação — antes de perguntar o escopo, antes de responder. Se os autos forem carregados no Claude, extraia no container (Caso A); se o PDF está no Windows do usuário, use o Desktop Commander (Caso B). Leia os autos integralmente antes de qualquer diagnóstico ou argumento. Só após a leitura, e a transcrição dos audiovisuais de depoimentos, interrogatórios, e demais provas, completa e integralmente, passe à Seção 2. Em nenhum caso peça ao usuário para rodar scripts manualmente ou mover arquivos.
@@ -30,7 +30,7 @@ demonstrar a violação constitucional de fundo. Nenhum pode ser sacrificado ao 
 
 ## Hermenêutica: Carlos Maximiliano
 
-Ao arguir o **sentido ou o alcance** de um dispositivo nesta matéria, a base é a exegese
+Ao argüir o **sentido ou o alcance** de um dispositivo nesta matéria, a base é a exegese
 clássica de Carlos Maximiliano, *Hermenêutica e Aplicação do Direito*, 20. ed. **Foco aqui:** interpretação constitucional (§§ 358–381): leitura ampla e finalística, que dê eficácia à norma. Aplicar ao prequestionamento a substância da violação, sem prejuízo da fórmula literal do dispositivo nos embargos e da violação direta, não reflexa. A exegese fica no sentido possível do texto (interpretação × construção, §§ 45–47); o capítulo constitucional de Maximiliano é raiz histórica, não estado da arte.
 
 **Como citar — nunca autor-data.** A doutrina de Maximiliano entra pela forma de citação
@@ -66,7 +66,7 @@ Quando o texto de uma página vier ilegível, rasterize-a e leia visualmente com
 
 **2.1 Identificar o fundamento da inadmissão e o recurso que cabe contra cada um.** A tabela que liga cada inciso do art. 1.030 do CPC ao recurso cabível, o texto da lei e os precedentes do STF sobre a escolha estão em `references/recurso-cabivel.md`. Ler antes da primeira linha: o erro na escolha entre o agravo interno e o agravo em recurso extraordinário não se corrige depois.
 
-**Ação exigida:** antes da primeira linha, listar cada fundamento da decisão de inadmissão com o inciso do art. 1.030 em que se apóia. Havendo tema de repercussão geral entre eles, redigir também o agravo interno, no mesmo prazo de quinze dias úteis, dirigido ao órgão que o regimento da origem indicar, com o distinguishing do Grupo F. O erro na escolha não se corrige depois.
+**Ação exigida:** antes da primeira linha, listar cada fundamento da decisão de inadmissão com o inciso do art. 1.030 em que se apóia. Havendo tema de repercussão geral entre eles, redigir também o agravo interno, no mesmo prazo de quinze dias úteis, dirigido ao órgão que o regimento da origem indicar, com a distinção do Grupo F. O erro na escolha não se corrige depois.
 
 **2.2 Ler a decisão de inadmissão**
 
@@ -85,7 +85,7 @@ Quando o texto de uma página vier ilegível, rasterize-a e leia visualmente com
 
 - Quais dispositivos constitucionais foram invocados expressamente nos embargos de declaração.
 - A fórmula foi explícita (literal) ou implícita? Se implícita, há risco — o STF não admite prequestionamento implícito.
-- Se o prequestionamento for deficiente, trate-o antes de qualquer outro argumento: demonstre que os embargos foram opostos com invocação expressa dos dispositivos constitucionais e invoque o art. 1.025 do CPC/2015, que considera prequestionada a matéria quando os embargos foram opostos ainda que o tribunal permaneça omisso.
+- Se o prequestionamento for deficiente, trate-o antes de qualquer outro argumento: demonstre que os embargos foram opostos com invocação expressa dos dispositivos constitucionais e invoque o art. 1.025 do CPC/2015, que considera prequestionada a matéria quando os embargos foram opostos ainda que o Tribunal permaneça omisso.
 
 **2.5 Inventariar os documentos nos autos**
 
@@ -112,7 +112,7 @@ Este filtro é interno — nunca aparece na peça.
 
 Se o usuário não forneceu, pergunte tudo de uma vez — não em turnos:
 
-1. Número do processo e **qual tribunal de origem** (TJ, TRF, TRT, TRE, STJ, TST, TSE, turma recursal JEF/JEC).
+1. Número do processo e **qual Tribunal de origem** (TJ, TRF, TRT, TRE, STJ, TST, TSE, Turma Recursal JEF/JEC).
 2. Fundamentos exatos da inadmissão — súmulas invocadas, Temas de repercussão geral, artigos do CPC — e o inciso do art. 1.030 em que a decisão se apoiou para cada um, que decide entre agravo interno e agravo em recurso extraordinário (§ 2.1).
 3. Causas de pedir autônomas do processo principal — cada causa gera tese constitucional separada.
 4. Estado do prequestionamento: os embargos de declaração invocaram os dispositivos constitucionais com fórmula literal?
@@ -145,9 +145,9 @@ PARTE 2 — Razões do Agravo (endereçadas ao STF)
   Pedidos / Rol de anexos
 ```
 
-**Regra de endereçamento:** a Petição de Interposição vai ao presidente do tribunal de origem; as Razões vão ao STF. Cruzar os endereçamentos é irregularidade formal.
+**Regra de endereçamento:** a Petição de Interposição vai ao Presidente do Tribunal de origem; as Razões vão ao STF. Cruzar os endereçamentos é irregularidade formal.
 
-**Turma Recursal JEF/JEC:** o cabimento é incontroverso — a turma recursal é o último grau para fins do art. 102, III, da CR (Súmula 640/STF).
+**Turma Recursal JEF/JEC:** o cabimento é incontroverso — a Turma Recursal é o último grau para fins do art. 102, III, da CR (Súmula 640/STF).
 
 ---
 
@@ -214,7 +214,7 @@ Texto integral em `references/regras-de-redacao.md`. Aplica-se a toda menção �
 
 ## Fontes, crédito e tendência
 
-Texto integral em `references/fontes-credito-e-tendencia.md`. Ler antes de usar obra de terceiro e antes de argumentar com a finalidade de uma reforma legal ou com tese ainda em formação nos tribunais superiores.
+Texto integral em `references/fontes-credito-e-tendencia.md`. Ler antes de usar obra de terceiro e antes de argumentar com a finalidade de uma reforma legal ou com tese ainda em formação nos Tribunais Superiores.
 
 ## Primeira leitura: a de quem nada sabe
 
