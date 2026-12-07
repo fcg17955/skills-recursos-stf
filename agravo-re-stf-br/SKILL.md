@@ -128,7 +128,7 @@ Se o usuário não forneceu, pergunte tudo de uma vez — não em turnos:
 
 ```
 PARTE 1 — Petição de Interposição
-  Endereçada ao Presidente ou ao Vice-Presidente do tribunal de origem, conforme o regimento
+  Endereçada ao Presidente ou ao Vice-Presidente do Tribunal de origem, conforme o regimento
   (TJ/TRF/TRT/TRE/STJ/TST/TSE),
   ou ao Presidente da Turma Recursal do JEF ou do JEC.
   Conteúdo mínimo: identificação das partes, fundamento (art. 1.042 CPC),
