@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Skills de recurso extraordinário e de agravo em recurso extraordinário ao Supremo Tribunal Federal (Brasil)",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
@@ -15,7 +15,7 @@
       "strict": false,
       "skills": [
         "./recurso-extraordinario-stf-cordioli",
-        "./agravo-re-stf-br"
+        "./agravo-re-stf-cordioli"
       ]
     }
   ]

@@ -1,4 +1,4 @@
-<!-- Arquivo de consulta da skill agravo-re-stf-br. Ler quando o SKILL.md mandar. -->
+<!-- Arquivo de consulta da skill agravo-re-stf-cordioli. Ler quando o SKILL.md mandar. -->
 
 # Como afastar cada súmula defensiva do STF
 

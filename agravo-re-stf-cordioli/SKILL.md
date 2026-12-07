@@ -1,11 +1,11 @@
 ---
-name: agravo-re-stf-br
+name: agravo-re-stf-cordioli
 description: "Redigir e revisar Agravo em Recurso Extraordinário (ARE, art. 1.042 CPC) contra inadmissão de RE por qualquer tribunal (TJ, TRF, TRT, TRE, STJ, TST, TSE, turmas recursais). Acionar em: ARE, negativa de seguimento de RE, jurisprudência defensiva do STF, Temas 660/339, art. 1.030 CPC, agravo interno do art. 1.030, § 2º, decisão de inadmissão mista, repercussão geral, prequestionamento, estratégia recursal constitucional, consulta de andamento/peças de ARE ou Reclamação já em trâmite no STF."
 license: CC-BY-4.0
 compatibility: Python 3 para scripts/conferir_quadro_de_prova.py; PyMuPDF para ler os PDFs dos autos.
 metadata:
   author: Fernando Cordioli Garcia
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Agravo em recurso extraordinário — método de trabalho

@@ -1,4 +1,4 @@
-<!-- Arquivo de consulta da skill recurso-extraordinario-stf-cordioli, com o mesmo texto do arquivo de igual nome da agravo-re-stf-br. -->
+<!-- Arquivo de consulta da skill recurso-extraordinario-stf-cordioli, com o mesmo texto do arquivo de igual nome da agravo-re-stf-cordioli. -->
 
 # 14. Discurso jurídico: a oração, a conjugação e a posição da parte
 
