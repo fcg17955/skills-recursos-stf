@@ -1,6 +1,6 @@
 ---
 name: recurso-extraordinario-stf-cordioli
-description: Redigir, revisar e formatar recurso extraordinário ao STF (art. 102, III, CR), contra-razões e memorial de RE. Acionar em RE, razões de RE, repercussão geral, prequestionamento, Temas 181, 339 e 660, precedentes dos Ministros, direitos humanos, decisão que declara fato que o processo desmente, quadro de prova, docx em papel timbrado.
+description: Redigir, revisar e formatar recurso extraordinário ao STF (art. 102, III, CR) e contra-razões de RE. Acionar em RE, razões de RE, repercussão geral, prequestionamento, Temas 181, 339 e 660, precedentes dos Ministros, Direitos Humanos, decisão que declara fato que o processo desmente, quadro de prova, docx em papel timbrado.
 license: CC-BY-4.0
 compatibility: Python 3 para scripts/conferir_quadro_de_prova.py.
 metadata:
@@ -14,7 +14,7 @@ metadata:
 
 Autor: Fernando Cordioli Garcia; licença Creative Commons Atribuição 4.0 Internacional (arquivo LICENSE do repositório).
 
-**Quando se aplica:** a todo recurso extraordinário — RE — ao STF, às contra-razões de RE e ao memorial ou petição dirigidos ao Relator do RE. O agravo contra a inadmissão do RE (art. 1.042 do CPC) segue a `agravo-re-stf-br`, publicada no mesmo repositório.
+**Quando se aplica:** a todo recurso extraordinário — RE — ao STF, às contra-razões de RE e à petição dirigida ao Relator do RE. O agravo contra a inadmissão do RE (art. 1.042 do CPC) segue a `agravo-re-stf-br`, publicada no mesmo repositório.
 
 **Lê-se junto com:** a `agravo-re-stf-br` (leitura dos autos, súmulas defensivas, fontes abertas) e o arquivo `references/discurso-juridico.md` desta skill (oração, conjugação, voz e posição da parte). No que é próprio do RE, vale esta skill. A ortografia dos arquivos é a anterior ao Acordo Ortográfico de 1990 (idéia, seqüência, vôo); a peça pode seguir a ortografia que o signatário adotar.
 
@@ -27,13 +27,13 @@ Autor: Fernando Cordioli Garcia; licença Creative Commons Atribuição 4.0 Inte
 1. **Os fatos.** Ler por inteiro as peças de origem em que a parte expôs os fatos (a petição inicial e o recurso julgado pelo acórdão recorrido) e listar, com a folha, o que o julgador fez contra esses fatos. O que fixa a discussão são os fatos.
 2. **A pergunta constitucional.** Escrever em uma frase o ato do julgador, o dispositivo da CR que ele contraria e o resultado pedido ao STF.
 3. **O que o STF diz.** Levantar, sobre cada dispositivo da CR invocado e sobre cada pressuposto que a peça terá de vencer, as súmulas, as súmulas vinculantes, os temas de repercussão geral e os precedentes dos Ministros que compõem o STF na data da redação, com o trecho que diz o que o pressuposto é e o que não é. Precedente de Ministro aposentado só entra quando não houver de Ministro atual. A composição do Plenário e das Turmas se lê no portal do STF.
-4. **As exigências do instituto.** Só então: todos os fundamentos suficientes do acórdão recorrido, com a folha; o lugar em que cada dispositivo da CR foi suscitado e decidido; prazo, preparo ou gratuidade; e a ficha de entrega (`entrega_<peça>.md`: a norma vigente do tribunal, o sistema que recebe a peça, com os formatos e os limites de tamanho que aceita, o ensaio real de envio, a via alternativa para cada recusa, o cronograma contado da hora-limite para trás e a forma de referência escolhida).
+4. **As exigências do instituto.** Só então: todos os fundamentos suficientes do acórdão recorrido, com a folha; o lugar em que cada dispositivo da CR foi suscitado e decidido; prazo, preparo ou gratuidade; e a ficha de entrega (`entrega_<peça>.md`: a norma vigente do Tribunal, o sistema que recebe a peça, com os formatos e os limites de tamanho que aceita, o ensaio real de envio, a via alternativa para cada recusa, o cronograma contado da hora-limite para trás e a forma de referência escolhida).
 
 ## 2. Estrutura da peça
 
 ### 2.1. Petição de interposição
 
-Dirigida ao Presidente ou ao Vice-Presidente do tribunal recorrido, em petição distinta da de eventual recurso especial (art. 1.029, *caput*, do CPC). Contém: a qualificação por remissão aos autos; o nome do recurso em linha própria; o acórdão recorrido, com as datas do julgamento e da publicação; a alínea do art. 102, III, da CR que autoriza o recurso (RISTF, art. 321); a contagem do prazo, com a prova do dia sem expediente; o preparo ou o pedido de gratuidade; os requerimentos de intimação para contra-razões, admissão e remessa; o fecho e as assinaturas. O que a interposição já diz não se repete nas razões.
+Dirigida ao Presidente ou ao Vice-Presidente do Tribunal recorrido, em petição distinta da de eventual recurso especial (art. 1.029, *caput*, do CPC). Contém: a qualificação por remissão aos autos; o nome do recurso em linha própria; o acórdão recorrido, com as datas do julgamento e da publicação; a alínea do art. 102, III, da CR que autoriza o recurso (RISTF, art. 321); a contagem do prazo, com a prova do dia sem expediente; o preparo ou o pedido de gratuidade; os requerimentos de intimação para contra-razões, admissão e remessa; o fecho e as assinaturas. O que a interposição já diz não se repete nas razões.
 
 ### 2.2. Razões: ordem das seções
 
@@ -42,7 +42,7 @@ O art. 1.029 do CPC fixa o conteúdo das razões (exposição do fato e do direi
 1. a pergunta constitucional e o resultado pedido, em poucos parágrafos;
 2. os fatos que provam a violação, em uma só cronologia;
 3. o mérito, com uma seção para cada dispositivo da CR (§ 2.3);
-4. o capítulo de direitos humanos, quando couber (§ 2.4);
+4. o capítulo de Direitos Humanos, quando couber (§ 2.4);
 5. o cabimento e o prequestionamento (§ 2.5);
 6. a repercussão geral, em tópico próprio (§ 2.6);
 7. os pedidos (§ 2.7), o fecho e as assinaturas.
@@ -63,9 +63,9 @@ Motivo: a razão que se ocupa de pormenores sem natureza constitucional repete-s
 
 **Ação exigida:** as razões têm um capítulo de mérito que liga cada garantia da CR violada à norma internacional correspondente, pela porta do art. 5º, §§ 2º e 3º, da CR. O dispositivo violado é sempre a garantia da CR; o tratado entra como conteúdo dela. Os instrumentos são os da Organização das Nações Unidas: o art. 14 do Pacto Internacional sobre Direitos Civis e Políticos, o Comentário Geral n.º 32 do Comitê de Direitos Humanos e, quando a parte é magistrado, os Princípios Básicos das Nações Unidas sobre a Independência do Judiciário. A Convenção Americana sobre Direitos Humanos só entra por ordem do titular. O capítulo registra também o esgotamento das vias internas.
 
-**A medir antes de redigir o capítulo:** o precedente do STF sobre a hierarquia dos tratados de direitos humanos não aprovados pelo rito do § 3º do art. 5º. Até 11/11/2026 ele não foi lido na fonte, e por isso esta skill não o cita.
+**A medir antes de redigir o capítulo:** o precedente do STF sobre a hierarquia dos tratados de Direitos Humanos não aprovados pelo rito do § 3º do art. 5º. Até 11/11/2026 ele não foi lido na fonte, e por isso esta skill não o cita.
 
-Motivo: o tratado posto em nota de rodapé deixa sem desenvolvimento a violação de direitos humanos. A skill do agravo (`agravo-re-stf-br`, arquivo `references/merito-e-redacao.md`, seção 9) trata a convencionalidade de outro modo, como registro de esgotamento, porque no agravo o tratado não é argumento de mérito.
+Motivo: o tratado posto em nota de rodapé deixa sem desenvolvimento a violação de Direitos Humanos. A skill do agravo (`agravo-re-stf-br`, arquivo `references/merito-e-redacao.md`, seção 9) trata a convencionalidade de outro modo, como registro de esgotamento, porque no agravo o tratado não é argumento de mérito.
 
 ### 2.5. Cabimento e prequestionamento
 
@@ -77,7 +77,7 @@ Das súmulas e dos temas do § 3, a peça trata só dos que podem barrar a pergu
 
 **Ação exigida:** tópico próprio, com título, que enuncia as questões constitucionais e demonstra a relevância de cada uma no caso concreto. O RISTF manda recusar o recurso sem "preliminar formal e fundamentada de repercussão geral" (art. 327), e o Plenário exige a demonstração "de forma fundamentada, distinta e em tópico exclusivo", ainda que a repercussão seja presumida (ARE 1.608.071 AgR/RS, Plenário, Relator o Ministro Presidente Edson Fachin, acórdão de 19/08/2026). O critério é o do art. 1.035, § 1º, do CPC: questões relevantes do ponto de vista econômico, político, social ou jurídico que ultrapassem os interesses subjetivos do processo. A peça que se apóia na presunção do art. 1.035, § 3º, diz qual súmula ou jurisprudência dominante do STF o acórdão contraria.
 
-A relevância social e política diz quem mais a questão atinge: a carreira ou a categoria da parte, a lei que a rege e os direitos humanos em jogo. Em causa de magistrado punido, isso inclui a carreira da magistratura, a Lei Orgânica da Magistratura Nacional, a independência judicial e, se alegado nos autos, o assédio moral.
+A relevância social e política diz quem mais a questão atinge: a carreira ou a categoria da parte, a lei que a rege e os Direitos Humanos em jogo. Em causa de magistrado punido, isso inclui a carreira da magistratura, a Lei Orgânica da Magistratura Nacional, a independência judicial e, se alegado nos autos, o assédio moral.
 
 Contagem de decisões só entra quando mede a mesma questão do recurso, e a peça traz o número e o que ele prova, sem descrever a pesquisa (§ 4.3).
 
@@ -93,7 +93,7 @@ O texto das Súmulas 279 a 284, 356, 399, 400 e 636, dos Temas 181, 339 e 660 e 
 
 **4.1. A peça afirma.** A peça diz o que a parte sustenta e não limita a si mesma. Não se escrevem "o Recorrente não pede", "não sustenta", "não alega", "não afirma", "não lhe atribui pedido próprio", "não provam, sozinhos", nem frase equivalente que entregue ao adversário um argumento. A violação suscitada se afirma como violação, e a demora documentada, como violação da duração razoável do processo (art. 5º, LXXVIII, da CR). Motivo: a parte não renuncia a argumento sem necessidade.
 
-**4.2. Deferência que não cede direito.** O registro é o suplicante, isto é, o tom de quem pede ao tribunal, com o tratamento e as fórmulas de cortesia do foro, atento ao Ministro e aos assessores. O erro e a demora do tribunal recorrido se dizem com datas e folhas. A deferência nunca recai sobre o direito da parte. Motivo: a peça há de ser congruente com a posição da parte e não reproduz, em tom "chapa branca", a versão do órgão que praticou o ato.
+**4.2. Deferência que não cede direito.** O registro é o suplicante, isto é, o tom de quem pede ao Tribunal, com o tratamento e as fórmulas de cortesia do foro, atento ao Ministro e aos assessores. O erro e a demora do Tribunal recorrido se dizem com datas e folhas. A deferência nunca recai sobre o direito da parte. Motivo: a peça há de ser congruente com a posição da parte e não reproduz, em tom "chapa branca", a versão do órgão que praticou o ato.
 
 **4.3. A peça não confessa a pesquisa.** O que não foi lido, medido ou pesquisado fica fora da peça. A peça não escreve "não leu", "não mediu", "não localizado", não descreve amostra nem sorteio e não usa categoria que o STF não usa. A lista do que falta medir vai para a tabela de medição e para a resposta ao titular. Motivo: a confissão de leitura não feita enfraquece a peça; o que a peça cita há de ser lido, e o que não foi lido fica fora dela.
 
@@ -118,7 +118,7 @@ O arquivo-fonte único, o gerador, o que ele aplica, a conferência visual do PD
 1. Cada seção de mérito tem um dispositivo da CR no título e abre por precedente do STF.
 2. A lei processual não aparece mais vezes do que a CR nas seções de mérito.
 3. A premissa central não se repete fora do lugar em que foi afirmada.
-4. Há capítulo de direitos humanos quando o § 2.4 o exige.
+4. Há capítulo de Direitos Humanos quando o § 2.4 o exige.
 5. Nenhuma frase do § 4.1 nem do § 4.3.
 6. Cada trecho retirado em relação à versão anterior tem ordem expressa do titular na conversa.
 7. Cada ordem da sessão foi cumprida (§ 5.2).
