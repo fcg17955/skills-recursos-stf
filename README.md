@@ -1,4 +1,4 @@
-# Skills de recurso aos tribunais superiores: recurso extraordinário e agravo em recurso extraordinário
+# Skills de recurso aos Tribunais Superiores: recurso extraordinário e agravo em recurso extraordinário
 
 Duas skills para o trabalho com recursos ao Supremo Tribunal Federal — STF. Skill é uma pasta de instruções que um assistente de inteligência artificial lê antes de executar uma tarefa; estas seguem o formato aberto Agent Skills (https://agentskills.io/specification), de modo que servem ao Claude e aos demais assistentes que adotam o formato.
 
@@ -8,7 +8,7 @@ As skills pressupõem a leitura integral dos autos, antes de qualquer diagnósti
 
 ## As duas skills
 
-`recurso-extraordinario-stf-cordioli` rege a interposição e as razões do recurso extraordinário (art. 102, III, da Constituição da República), as contra-razões e o memorial ao Relator: a ordem de trabalho antes da primeira linha, a estrutura da peça, o mérito centrado no dispositivo constitucional, o capítulo de direitos humanos ligado ao art. 14 do Pacto Internacional sobre Direitos Civis e Políticos, as súmulas e os temas que barram o recurso, o caminho do recurso na origem e no STF, e o ataque à decisão que declara, como motivo para não julgar o mérito, fato que o processo não contém.
+`recurso-extraordinario-stf-cordioli` rege a interposição e as razões do recurso extraordinário (art. 102, III, da Constituição da República) e as contra-razões: a ordem de trabalho antes da primeira linha, a estrutura da peça, o mérito centrado no dispositivo constitucional, o capítulo de Direitos Humanos ligado ao art. 14 do Pacto Internacional sobre Direitos Civis e Políticos, as súmulas e os temas que barram o recurso, o caminho do recurso na origem e no STF, e o ataque à decisão que declara, como motivo para não julgar o mérito, fato que o processo não contém.
 
 `agravo-re-stf-br` rege o agravo do art. 1.042 do Código de Processo Civil — CPC contra a inadmissão do recurso extraordinário e o agravo interno do art. 1.030, § 2º, do CPC, cabível quando a inadmissão aplica tema de repercussão geral: a leitura dos autos, a escolha do recurso que cabe contra cada fundamento, a fórmula de afastamento de cada súmula defensiva do STF, o mérito, a consulta ao andamento no STF e o mesmo ataque à decisão que impede o julgamento do mérito.
 
@@ -22,18 +22,18 @@ python scripts/conferir_quadro_de_prova.py quadro.md --autos pasta_dos_textos_ex
 
 As duas skills se completam e se instalam juntas.
 
-No Claude Code, registra-se este repositório como fonte de plugins e instala-se o pacote:
+No Claude Code, registra-se este repositório como catálogo de pacotes (*marketplace*, no vocabulário do programa) e instala-se o pacote das duas skills:
 
 ```
 /plugin marketplace add fcg17955/skills-recursos-stf
 /plugin install recursos-stf@skills-recursos-stf
 ```
 
-Sem o sistema de plugins, basta copiar cada pasta para `~/.claude/skills/`.
+Sem o catálogo, basta copiar cada pasta para `~/.claude/skills/`.
 
-No aplicativo do Claude (claude.ai e aplicativo de computador), compacta-se cada pasta em arquivo `.zip`, com o `SKILL.md` dentro da pasta, e envia-se o arquivo em Customize, Skills, botão "+", "Create skill", "Upload a skill"; a execução de código precisa estar ligada na conta. O passo a passo oficial está em https://support.claude.com/en/articles/12512180-using-skills-in-claude.
+No aplicativo do Claude (claude.ai e aplicativo de computador), compacta-se cada pasta em arquivo `.zip`, com o `SKILL.md` dentro da pasta, e envia-se o arquivo pela página de envio da conta, https://claude.ai/plugins/new/upload, que aceita o .zip com o SKILL.md; a execução de código precisa estar ligada na conta. O passo a passo oficial está em https://support.claude.com/en/articles/12512180-using-skills-in-claude.
 
-Pela API do Claude, envia-se cada pasta pelos endpoints `/v1/skills`, e a requisição lista a skill em `container.skills`, com a ferramenta de execução de código ligada, conforme https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.
+Pela API do Claude, envia-se cada pasta pelo serviço `/v1/skills`, e a requisição lista a skill em `container.skills`, com a ferramenta de execução de código ligada, conforme https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.
 
 Em outro assistente compatível com o formato Agent Skills, copia-se cada pasta para o diretório de skills que o assistente indicar.
 
@@ -47,7 +47,7 @@ As skills foram redigidas com o Claude, assistente de inteligência artificial d
 
 ## Sobre o autor
 
-Fernando Cordioli Garcia é bacharel em Direito pela Universidade do Planalto Catarinense (2003), especialista em Direito Material e Processual Civil e em Direito e Gestão Judiciária para Magistrados. Foi advogado, inscrito na OAB/SC sob o n.º 19.604, de 2004 a 2007, e Juiz de Direito do Tribunal de Justiça de Santa Catarina de 2007 a 2016. Pesquisa direitos humanos e a Lei Orgânica da Magistratura Nacional.
+Fernando Cordioli Garcia é bacharel em Direito pela Universidade do Planalto Catarinense (2003), especialista em Direito Material e Processual Civil e em Direito e Gestão Judiciária para Magistrados. Foi advogado, inscrito na OAB/SC sob o n.º 19.604, de 2004 a 2007, e Juiz de Direito do Tribunal de Justiça de Santa Catarina de 2007 a 2016. Pesquisa Direitos Humanos e a Lei Orgânica da Magistratura Nacional.
 
 Currículo Lattes: https://lattes.cnpq.br/9630173863817943
 ORCID: https://orcid.org/0009-0005-8207-3581
