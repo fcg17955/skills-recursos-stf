@@ -1,6 +1,11 @@
 ---
 name: agravo-re-stf-br
 description: "Redigir e revisar Agravo em Recurso Extraordinário (ARE, art. 1.042 CPC) contra inadmissão de RE por qualquer tribunal (TJ, TRF, TRT, TRE, STJ, TST, TSE, turmas recursais). Acionar em: ARE, negativa de seguimento de RE, jurisprudência defensiva do STF, Temas 660/339, art. 1.030 CPC, agravo interno do art. 1.030, § 2º, decisão de inadmissão mista, repercussão geral, prequestionamento, estratégia recursal constitucional, consulta de andamento/peças de ARE ou Reclamação já em trâmite no STF."
+license: CC-BY-4.0
+compatibility: Python 3 para scripts/conferir_quadro_de_prova.py; PyMuPDF para ler os PDFs dos autos.
+metadata:
+  author: Fernando Cordioli Garcia
+  version: "1.0.0"
 ---
 
 # Agravo em Recurso Extraordinário — Método de Trabalho
@@ -59,28 +64,7 @@ for i in range(ini, min(fim, len(doc))):
 
 Quando o texto de uma página vier ilegível, rasterize-a e leia visualmente com `view` antes de continuar; o comando de rasterização está em `references/leitura-dos-autos.md`.
 
-**2.1 Identificar o fundamento da inadmissão e o recurso que cabe contra cada um**
-
-O recurso não se escolhe pelo nome da súmula ou do tema que a decisão cita, e sim pelo inciso do art. 1.030 do CPC em que a presidência ou a vice-presidência da origem se apoiou para cada fundamento. Cada fundamento recebe o recurso que a lei lhe dá:
-
-| Fundamento da decisão da origem | Base legal | Recurso cabível |
-|---|---|---|
-| Requisito geral de admissibilidade: súmula clássica (279, 280, 282, 283, 284, 356, 636 e outras), intempestividade, preparo, falta de tópico de repercussão geral | Art. 1.030, V | Agravo em recurso extraordinário (art. 1.042), dirigido ao presidente ou ao vice-presidente da origem e julgado pelo Supremo; impugna cada fundamento (§ 6) |
-| Tema de repercussão geral sem repercussão reconhecida, ou acórdão conforme tese fixada em repercussão geral, inclusive os Temas 181, 339 e 660 | Art. 1.030, I, "a" | Agravo interno ao colegiado do próprio tribunal de origem (art. 1.030, § 2º, e art. 1.021); o distinguishing do tema faz-se nele (`references/sumulas-defensivas-stf.md`, Grupo F) |
-| Acórdão conforme tese de recursos repetitivos | Art. 1.030, I, "b" | Agravo interno na origem (art. 1.030, § 2º) |
-| Sobrestamento à espera do julgamento de tema | Art. 1.030, III | Agravo interno na origem (art. 1.030, § 2º) |
-| Decisão mista: tema de repercussão geral e fundamento autônomo do inciso V | Art. 1.030, I, "a", e V | Os dois recursos, no mesmo prazo, cada um contra a parte da decisão que lhe toca |
-
-Texto da lei, lido no Planalto em 07/12/2026 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm): "Da decisão proferida com fundamento nos incisos I e III caberá agravo interno, nos termos do art. 1.021" (art. 1.030, § 2º); e o art. 1.042, na redação da Lei n.º 15.484/2026, dá o agravo contra a inadmissão "salvo quando fundada na aplicação de entendimento firmado em regimes de repercussão geral, de relevância da questão de direito federal infraconstitucional ou de julgamento de recursos repetitivos" (https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15484.htm).
-
-O que o Supremo decide sobre a escolha, em ementas oficiais lidas em 07/12/2026 na pesquisa de jurisprudência do Tribunal (https://jurisprudencia.stf.jus.br):
-
-- O agravo em recurso extraordinário contra a parte da decisão que aplica tema de repercussão geral é erro grosseiro e não admite fungibilidade: Rcl 96.417 ED-AgR (Primeira Turma, Relator o Ministro Flávio Dino, julgamento em 28/09/2026); ARE 1.570.471 AgR-segundo (Segunda Turma, Relator o Ministro Gilmar Mendes, 28/09/2026); Rcl 90.423 AgR (Segunda Turma, Relator o Ministro André Mendonça, 22/04/2026).
-- A inadmissão pelos Temas 181, 339 e 660 é aplicação de repercussão geral e desafia agravo interno: Rcl 99.545 AgR (Segunda Turma, Relator o Ministro Gilmar Mendes, 26/10/2026); quanto ao Tema 660, também a Rcl 86.996 AgR (Segunda Turma, Relator o Ministro Gilmar Mendes, 16/06/2026); quanto aos Temas 181 e 339 aplicados juntos, a Rcl 74.882 AgR-ED (Segunda Turma, Relator o Ministro Gilmar Mendes, 25/04/2025).
-- A decisão mista exige os dois agravos, em exceção ao princípio da unirrecorribilidade, e o agravo em recurso extraordinário sozinho é erro grosseiro: Rcl 80.679 AgR (Primeira Turma, Relator o Ministro Flávio Dino, 06/10/2025, vencido o Ministro Alexandre de Moraes).
-- A alegação de que o recurso extraordinário trazia tese que o tema aplicado não alcança vai no agravo interno e não justifica o agravo em recurso extraordinário: Rcl 90.423 AgR.
-- O recurso incabível não impede o trânsito em julgado, e a conversão posterior, pela origem, do agravo em recurso extraordinário em agravo interno não o desfaz: Rcl 80.993 AgR (Primeira Turma, Relator o Ministro Flávio Dino, 24/11/2026).
-- A reclamação ao Supremo contra a aplicação do tema exige o agravo interno julgado antes (art. 988, § 5º, II, do CPC): Rcl 99.545 AgR. Desde a Lei n.º 15.484/2026, a reclamação "será liminarmente indeferida" quando não esgotadas as instâncias ordinárias "ou o ato atacado não se mostrar manifestamente em desacordo com o precedente qualificado" (texto lido no Planalto em 07/12/2026).
+**2.1 Identificar o fundamento da inadmissão e o recurso que cabe contra cada um.** A tabela que liga cada inciso do art. 1.030 do CPC ao recurso cabível, o texto da lei e os precedentes do STF sobre a escolha estão em `references/recurso-cabivel.md`. Ler antes da primeira linha: o erro na escolha entre o agravo interno e o agravo em recurso extraordinário não se corrige depois.
 
 **Ação exigida:** antes da primeira linha, listar cada fundamento da decisão de inadmissão com o inciso do art. 1.030 em que se apóia. Havendo tema de repercussão geral entre eles, redigir também o agravo interno, no mesmo prazo de quinze dias úteis, dirigido ao órgão que o regimento da origem indicar, com o distinguishing do Grupo F. O erro na escolha não se corrige depois.
 
@@ -199,33 +183,7 @@ O que esta skill aproveitou de terceiros, com autor, licença, endereço e o que
 
 ## 16. Decisão que declara o que impede o julgamento do mérito: só se aponta com prova
 
-**Por quê.** A decisão que não julga o pedido costuma apoiar-se em uma frase sobre o próprio processo (um prazo, uma intimação, a falta de um documento, a falta de um argumento), e essa frase pode não corresponder ao que o processo contém; quando isso acontece, a parte perde o acesso à justiça, e a decisão deixa sem resposta os argumentos dela. Quem escreve a frase é o julgador, e a parte só obtém o julgamento se mostrar, com o documento ao lado, que a frase não se sustenta; por isso a falha só se aponta com prova, e as travas abaixo são redundantes de propósito.
-
-**Quando se aplica.** A toda peça que ataca decisão que não julgou o mérito: não conhecimento, inadmissão, negativa de seguimento, recurso julgado prejudicado, extinção sem resolução do mérito.
-
-**Duas expressões desta seção.** Declaração de barreira é a frase da decisão que serve de motivo para não julgar o pedido. Documento do processo é a peça dos autos que se pode abrir e conferir (despacho, certidão, ofício, petição, procuração, ata, acórdão anterior), identificada pelo nome, pela data e pela página ou pelo evento.
-
-**Ação exigida.**
-
-1. Antes da primeira linha da peça, copiar, entre aspas, cada declaração de barreira da decisão atacada e separá-las em três espécies. A primeira é a declaração sobre fato do processo: que um prazo foi fixado, que uma intimação foi entregue, que falta procuração, que a matéria não foi suscitada, que a parte não impugnou um fundamento, que a parte pediu o que não pediu. A segunda é a declaração de enquadramento: que o recurso pede reexame de prova, que a ofensa à Constituição é reflexa, que a matéria é infraconstitucional, que o caso se ajusta a um tema, sem dizer qual prova teria de ser reexaminada nem qual lei teria de ser interpretada. A terceira é a fórmula que serve a qualquer processo: o parágrafo ou a ementa que não cita ato nem página deste processo.
-2. Para cada declaração sobre fato do processo, abrir o documento do processo a que ela se refere e ler o documento inteiro. O resultado vai ao quadro de prova, com cinco colunas: a frase literal da decisão; onde a decisão a escreve (documento e página ou evento); o que o documento do processo registra; qual é o documento do processo, com a data e a página ou o evento; e o trecho literal desse documento.
-3. Montar o segundo quadro, com o que a parte escreve e o que a decisão responde, uma linha para cada argumento capaz de mudar o resultado. A obrigação de responder vale para os dois lados: a parte impugna cada fundamento da decisão (Súmula 283 do STF; Súmula 287 do STF: "Nega-se provimento ao agravo, quando a deficiência na sua fundamentação, ou na do recurso extraordinário, não permitir a exata compreensão da controvérsia"), e a decisão enfrenta os argumentos da parte, porque não se considera fundamentada a que "não enfrentar todos os argumentos deduzidos no processo capazes de, em tese, infirmar a conclusão adotada pelo julgador" (art. 489, § 1º, IV, do CPC; art. 93, IX, da CR). A decisão que incorre nessa conduta é omissa (art. 1.022, parágrafo único, II, do CPC), e a linha sem resposta vai primeiro aos embargos de declaração.
-4. Na peça, a declaração sobre fato do processo que o documento desmente se ataca como premissa de fato equivocada, com os precedentes que o Supremo tem sobre isso (`recurso-extraordinario-stf-cordioli`, § 3; cópia desta seção no § 10 de lá), porque conferir em um documento do processo se um ato existe não é reexaminar prova. A declaração de enquadramento se ataca mostrando que a decisão não indica a prova nem a lei de que fala. A fórmula se ataca mostrando que ela não cita ato nem página do processo.
-5. A peça afirma, sem atenuar, o que a prova mostra: transcreve a frase da decisão, transcreve o trecho do documento do processo, indica as duas páginas e diz que a decisão declara fato que o processo não contém. O efeito se diz por inteiro: a declaração fechou o julgamento do pedido, e a parte ficou sem a apreciação que a Constituição lhe garante (art. 5º, XXXV). Havendo capítulo de direitos humanos, os dois quadros são a prova da falta de decisão fundamentada e da ineficácia do recurso interno.
-
-**Travas de segurança.** São redundantes de propósito: cada uma, sozinha, impede que entre na peça uma acusação sem prova, e nenhuma dispensa as outras.
-
-1. Leitura inteira. A linha do quadro de prova só nasce de documento do processo lido por inteiro nesta sessão, no texto extraído dos autos. Resumo, anotação de sessão anterior, lembrança do titular e trecho achado por busca de palavra não servem de prova.
-2. Citação literal dos dois lados. A linha traz, entre aspas, a frase da decisão e o trecho do documento do processo, cada um com a página ou o evento. Paráfrase não entra no quadro.
-3. Conferidor. Antes de a peça citar o quadro, rodar `python scripts/conferir_quadro_de_prova.py quadro.md --autos <pasta dos textos extraídos>` (o programa acompanha esta skill). Ele reprova a linha sem as cinco colunas, sem aspas, sem página, ou cujo trecho não esteja, palavra por palavra, no texto do processo. Linha reprovada não vai à peça. O programa não decide se o julgador errou; só barra a linha sem prova.
-4. Segunda leitura independente. Outro agente, ou uma leitura nova feita do zero, recebe só a frase da decisão e os autos, sem o quadro, e responde se o processo a confirma ou a desmente. Se a resposta divergir do quadro, a linha sai da peça.
-5. Dúvida fica fora. A declaração que o documento não permite conferir, ou que admite duas leituras, não entra na peça: vai à lista do que falta medir, entregue ao titular. Afirmar erro de fato que o processo não prova é o que a lei chama de "alterar a verdade dos fatos" (art. 80, II, do CPC), e dá ao tribunal o motivo para multar a parte e para não julgar outra vez.
-6. Fato, e não intenção. A peça diz o que a decisão escreve e o que o documento registra. Não atribui intenção a quem decidiu e não usa contra o julgador palavras como mentira, falsidade, fraude ou má-fé, porque o art. 78 do CPC veda "expressões ofensivas nos escritos apresentados" e a ofensa desvia o julgamento da prova para o tom.
-7. Só o que muda o resultado. Embargos de declaração e agravo interno levam apenas as linhas capazes de mudar o resultado, porque os embargos "manifestamente protelatórios" têm multa de até dois por cento do valor da causa (art. 1.026, § 2º) e o agravo interno "manifestamente inadmissível ou improcedente em votação unânime" tem multa de um a cinco por cento (art. 1.021, § 4º).
-8. Medição de texto repetido. A contagem de frases iguais entre duas decisões do mesmo processo só entra na peça quando prova que um argumento ficou sem resposta, com o número e o que ele prova.
-9. Quem assina confere. Os dois quadros vão ao titular e ao advogado junto com a peça, antes do protocolo, com a lista das linhas que ficaram fora e o motivo de cada uma.
-
-**Conferência antes de entregar.** Cada afirmação da peça de que a decisão declara fato que o processo não contém corresponde a uma linha aprovada do quadro de prova; o conferidor rodou com a pasta dos autos e não reprovou linha usada; a segunda leitura foi feita; a lista do que ficou fora foi entregue. Textos de lei e da súmula lidos em 07/12/2026 em https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm e https://jurisprudencia.stf.jus.br.
+O método, os dois quadros e as nove travas de segurança estão em `references/decisao-que-impede-o-merito.md`, e o conferidor do quadro é `scripts/conferir_quadro_de_prova.py`. Ler em toda peça que ataca decisão que não julgou o mérito: não conhecimento, inadmissão, negativa de seguimento, recurso julgado prejudicado, extinção sem resolução do mérito.
 
 ## Referências rápidas
 
@@ -252,62 +210,16 @@ O que esta skill aproveitou de terceiros, com autor, licença, endereço e o que
 
 ## Morte de pessoa: "faleceu", "falecido", "morreu" — nunca "morto em"
 
-**Quando se aplica:** em todo texto, em qualquer campo (título, corpo, resumo, legenda, crédito, lâmina, peça, carta, e-mail, relatório, nota, tradução), sempre que se mencionar que uma pessoa morreu.
-
-**Ação exigida:** escrever "falecido em 2019", "falecida em 2022", "que faleceu em 11 de fevereiro de 2019", "faleceu em 2019" ou "morreu em 2019". É vedado o aposto "Fulano, morto em [data]", e vedada a forma "foi morto" quando ninguém o matou. "Assassinado", "executado" ou "morto por [autor]" só cabem quando a morte foi causada por outra pessoa e a fonte o prova.
-
-**Por quê:** "morto" é particípio de dois verbos, "matar" e "morrer"; no aposto, o leitor entende morte causada por outrem, como se a pessoa tivesse sido assassinada, e a frase soa pejorativa para quem faleceu e para a família.
-
-**Fontes de língua:** José Maria da Costa, na coluna Gramatigalhas do Migalhas ("Morto ou falecido", 8/12/2021), respondendo a leitores que perguntavam justamente sobre a frase "Fulano de Tal, grande jurista, morto em 2010", ensina que a forma é gramatical, mas ambígua entre morte natural e assassinato, e que se deve preferir "falecido" ou, sendo o caso, "assassinado" (https://www.migalhas.com.br/coluna/gramatigalhas/356171/morto-ou-falecido). Napoleão Mendes de Almeida (Gramática Metódica, 34. ed., 1986, p. 370) trata "falecer" e "morrer" como sinônimos perfeitos, e Rui Barbosa escreveu que no naufrágio do Lusitânia "faleceram mil e tantas pessoas": "falecer" serve também para morte em acidente, como a do Jornalista Ricardo Boechat, na queda de helicóptero de 11/02/2019 (citações reunidas em https://www.recantodasletras.com.br/gramatica/4634646). Os comunicados oficiais usam a mesma palavra: a Associação Paulista de Magistrados "comunica o falecimento" do Desembargador Laércio Laurelli, em 26/12/2022 (https://apamagis.org.br/comunicado-de-falecimento-exmo-des-laercio-laurelli-aposentado/).
-
-**Exemplos:**
-
-- Errado: "o Jornalista Ricardo Boechat, um dos mais conhecidos do país, morto em 2019". Certo: "o Jornalista Ricardo Boechat, um dos mais conhecidos do país, falecido em 2019".
-- Errado: "o Desembargador Laércio Laurelli, aposentado do Tribunal de Justiça de São Paulo, morto em 2022". Certo: "o Desembargador Laércio Laurelli, aposentado do Tribunal de Justiça de São Paulo, falecido em 2022".
-
-**Tradução:** o texto em outra língua usa o verbo neutro de morrer ("who died in 2019", "décédé en 2019", "fallecido en 2019", "verstorben 2019"), nunca o de matar ("killed", "tué", "getötet").
-
-**Conferência antes de entregar ou publicar:** procurar no texto inteiro "morto em", "morta em", "mortos em", "mortas em", ", morto" e ", morta"; cada ocorrência que não descreva morte causada por outra pessoa, provada pela fonte, troca-se por "falecido em", "falecida em" ou "que faleceu em". A regra não alcança "ameaça de morte", "pena de morte" e as demais expressões em que "morte" é substantivo.
+Texto integral em `references/regras-de-redacao.md`. Aplica-se a toda menção à morte de uma pessoa: escreve-se "falecido em" ou "morreu em", nunca "morto em".
 
 ## Fontes, crédito e tendência
 
-**Quando se aplica:** a todo documento de saída desta skill (peça, matéria, parecer, relatório, ensaio, trabalho acadêmico, nota) que use fato, argumento ou texto tirado de obra de terceiro, e a toda argumentação que invoque a finalidade de uma reforma legal ou uma tese ainda em formação nos tribunais superiores.
-
-**Ação exigida:**
-
-1. **O crédito vai no documento, não na skill.** Toda afirmação tirada de obra catalogada sai com a referência no ponto de uso. A skill guarda só o catálogo; nenhuma fonte fica creditada apenas nela. Fonte de método (texto didático, skill de terceiro) não entra em peça; em relatório, entra na lista de fontes de método. Lei, súmula, tema e código vão no corpo do texto, sem referência; na matéria jornalística, o crédito vai no texto com o endereço completo, sem nota.
-1-A. **A forma da referência segue a função e o limite, e se escolhe antes da primeira linha**. Referência **ao fim do parágrafo**, entre parênteses, com o endereço completo, quando a fonte é o eixo do que o parágrafo afirma e o leitor deve vê-la enquanto lê (paráfrase que sustenta a tese, precedente que se pede aplicar, obra do orientando do relator); é a forma natural da matéria, do relatório, do parecer, do texto acadêmico sem limite de laudas e do que se lê em tela. **Nota de rodapé** quando a referência é apoio, não eixo (cadeia de precedentes no mesmo sentido, dados bibliográficos completos, transcrição longa, observação lateral); é a forma da peça extensa, do documento com limite de páginas e do que se imprime, porque mantém o corpo legível e as laudas sob controle. **Uso híbrido** no mesmo documento é permitido com duas condições: a mesma função recebe sempre a mesma forma (eixo no parágrafo, apoio no rodapé) e a mesma fonte nunca aparece das duas formas. A escolha (fim de parágrafo, rodapé ou híbrida) e o seu motivo (limite de laudas, meio de leitura, destinatário) ficam na ficha de entrega da peça (a anotação, feita antes da redação, do destino, do sistema de protocolo, do prazo, do formato e da forma de citação) ou no estado do projeto, e valem para o documento inteiro.
-2. **Catálogo:** `references/fontes-abertas-re.md` desta skill, com autor, licença, endereço de origem, SHA-256 do exemplar e as formas de referência prontas por obra. Obra nova entra no catálogo antes de ser usada; obra que não está nele só entra no documento depois de conferida no exemplar.
-3. **Licença decide o uso:** ato oficial transcreve-se com a fonte (Lei n.º 9.610/1998, art. 8º, IV); obra Creative Commons cita-se em trecho com crédito e página; código MIT adapta-se mantendo o aviso; texto sem licença e dissertação só em citação curta ou paráfrase com "Cf."; domínio público (autor falecido há mais de setenta anos, art. 41 da mesma lei) transcreve-se com crédito, depois de conferida a data da morte.
-4. **Dissertação orientada ou examinada por ministro** do STF ou do STJ, e tese do próprio ministro: registrar orientador e banca no catálogo e usar a obra como argumento de coerência do julgador (o que ele aprovou em banca ou escreveu, confrontado com o voto que o contrarie), com a referência da obra e a do voto, nunca como ataque pessoal.
-5. **Evolução dos institutos:** ao argumentar com a finalidade de uma norma, dizer no documento qual reforma criou a regra, que problema ela dizia resolver e qual contra-reforma a seguiu, com a exposição de motivos ou o texto oficial como fonte; só entra no documento o que tiver fonte oficial.
-6. **Tendência:** o que ainda não é direito vigente (tema de repercussão geral afetado sem mérito, repetitivo afetado, ação de controle concentrado pendente, projeto de lei, enunciado de fórum ou jornada) vive na lista de vigilância do projeto em curso (`vigilancia-tendencias.md` na pasta do projeto, com fonte, data e estado), e entra no documento como tese por vir, nunca afirmada como direito vigente.
-7. **Conferência antes de entregar:** percorrer o texto pronto e, para cada obra do catálogo usada, confirmar que a referência está no ponto de uso, que o endereço abre, que a página citada existe no exemplar e que a forma escolhida na ficha (fim de parágrafo, rodapé ou híbrida) foi mantida em todo o documento, sem fonte repetida nas duas formas; o passo soma-se à lista de revisão final desta skill.
-
-**Por quê:** quem lê a peça precisa conferir cada fonte no ponto em que ela sustenta a afirmação; a forma da referência acompanha a função da fonte e o limite de laudas; e a licença de cada obra decide quanto dela se pode reproduzir.
+Texto integral em `references/fontes-credito-e-tendencia.md`. Ler antes de usar obra de terceiro e antes de argumentar com a finalidade de uma reforma legal ou com tese ainda em formação nos tribunais superiores.
 
 ## Primeira leitura: a de quem nada sabe
 
-**Quando se aplica:** a todo texto desta skill que sai para leitor de fora, em toda versão entregue, a começar pela primeira, e antes de qualquer outra revisão. É a primeira de seis leituras de revisão (quem nada sabe, quem decide, o adversário, a língua, os conferidores, a entrega).
-
-**Ação exigida:** lê-se o texto na ordem em que o destinatário o lerá, sem recorrer ao que o redator sabe do caso. O leitor presumido muda com o documento: na peça, o julgador que nunca viu os autos; na petição a órgão internacional, o funcionário estrangeiro que não conhece o direito nem as instituições do Brasil; no parecer e na minuta, o advogado que não acompanhou o projeto; na matéria e no carrossel, o leitor de fora da cidade e do meio forense. A cada frase perguntam-se quem, o quê, qual, onde e quando. Marca-se cada termo de ofício, sigla, pessoa, órgão, objeto, documento ou fato usado antes de ser explicado, e cada artigo definido ou pronome sem referente já apresentado. Cada marca se corrige no ponto da primeira menção, com a explicação na própria frase. Quando a sessão dispõe de agente auxiliar, a leitura é feita por um agente que recebe só o texto, sem contexto algum do caso, e devolve a lista do que não entendeu; a lista vai à resposta.
-
-**Por quê:** quem escreveu o texto conhece o caso e não percebe o que falta ao leitor que não o conhece; a leitura neutra, feita desde a primeira versão, mostra esses defeitos antes que o texto saia.
+Texto integral em `references/regras-de-redacao.md`. Aplica-se a toda versão entregue, antes de qualquer outra revisão.
 
 ## Título como ementa e título que abre o texto
 
-### Título como ementa do que encabeça
-
-**Quando se aplica:** a todo título, subtítulo, intertítulo e legenda de quadro em texto (peça, matéria, parecer, relatório, ensaio, nota, resposta longa na conversa), em qualquer nível de capitulação. Ficam de fora os títulos que a forma da peça impõe e que, por isso, nomeiam a parte em vez de resumi-la: o endereçamento; "Dos fatos", que encabeça a abertura da peça dirigida a julgador, cujos primeiros parágrafos já dizem o caso, a fase atual e a providência pedida; "Dos pedidos"; "Dos documentos que acompanham o recurso"; e o rol de anexos. Fica de fora também a manchete de matéria jornalística, com a sua linha-fina, que segue regra própria.
-
-**Ação exigida:** o título afirma, com sujeito, verbo e o nome de quem praticou o ato, o fato ou a tese que os parágrafos abaixo dele provam, de modo que o leitor saiba o que vai ler antes de ler. São vedados o título que só nomeia o tema ("O mandado de segurança", "Da violação ao artigo 93", ou "Dos fatos" em qualquer lugar que não seja a abertura da peça), o título que anuncia sem dizer ("O que se passou no tribunal"), o título que só se entende depois de ler o corpo ("A questão alcança todo recurso"), a pergunta enigmática, o rótulo de duas ou três palavras e o travessão (salvo na legenda de quadro e de tabela, "Quadro 1 — ...", forma que a ABNT impõe), inclusive nos modelos "Art. [X] da CR — [descrição]" (`agravo-re-stf-br`) e "TESE 1 — [título]", que passam a usar dois-pontos ou a frase inteira. A segunda idéia entra por conjunção. Título longo não é defeito quando cada palavra carrega fato; título curto que esconde o fato é defeito.
-
-**Conferência antes de entregar:** ler só os títulos, em seqüência, sem o corpo. Eles têm de contar a peça inteira, com agentes, atos e datas; em peça, os primeiros parágrafos de "Dos fatos" a resumem, e a seqüência dos títulos que vêm depois é a ementa dela. Título que não se entende sozinho volta à escrita.
-
-**Por quê:** o título vago obriga o leitor a ler o corpo para saber o que o título devia anunciar, ao passo que o título que diz o fato permite ler a peça pela seqüência dos títulos.
-
-**Exemplos** (redigidos para ilustrar a regra; não vêm de peça real): errado: "1.1 O processo administrativo e os atos que a Recorrente submeteu ao Poder Judiciário"; certo: "1.1 O mandado de segurança de 2019 atacou três atos coatores do Secretário de Estado da Fazenda no processo administrativo fiscal: o auto de infração lavrado sem intimação da empresa, a defesa declarada intempestiva antes do fim do prazo e a multa dobrada sem lei que a preveja". Errado: "5. Da repercussão geral"; certo: "5. A pergunta deste recurso, se o tribunal pode deixar de julgar o recurso pela falta de um documento que a certidão dos autos registra como juntado, repete-se em todo recurso inadmitido pela mesma fórmula, e aqui deixou sem julgamento a defesa da Recorrente contra a multa".
-
-### Artigo no título que abre o texto
-
-No título que abre o texto (manchete, linha-fina, título de relatório, assunto de e-mail, primeira lâmina), nada foi apresentado antes: ali o definido só cabe para o nome próprio, para o termo que o próprio título já apresentou e para a parte de coisa já apresentada que o substantivo identifica; o resto entra pelo indefinido ou com o qualificativo que diz o que o objeto é. O intertítulo e o título de seção vêm depois do texto que apresenta o objeto e seguem a regra "Título como ementa"; o endereçamento e os títulos que a forma da peça impõe ficam fora.
+Texto integral em `references/regras-de-redacao.md`. Aplica-se a todo título, subtítulo e legenda de quadro, e confere-se antes de entregar.
