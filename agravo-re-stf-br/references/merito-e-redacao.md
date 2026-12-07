@@ -80,7 +80,7 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 
 **Admissibilidade**
 - [ ] O prazo foi calculado em dias úteis (arts. 219 e 1.003, § 5º, do CPC), com o feriado local comprovado no ato da interposição (art. 1.003, § 6º)?
-- [ ] O endereçamento está correto (Interposição ao Presidente do Tribunal; Razões ao STF)?
+- [ ] O endereçamento está correto (Interposição ao Presidente ou ao Vice-Presidente do Tribunal, conforme o regimento; Razões ao STF)?
 - [ ] Cada fundamento da inadmissão foi impugnado individualmente?
 - [ ] Para cada súmula: a hipótese de afastamento correta foi aplicada?
 - [ ] Para cada Tema de repercussão geral: o distinguishing factual foi construído no agravo interno, ou no agravo regimental se o tema foi aplicado pelo Relator já no Supremo?
