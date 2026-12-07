@@ -66,7 +66,7 @@ Quando o texto de uma página vier ilegível, rasterize-a e leia visualmente com
 
 **2.1 Identificar o fundamento da inadmissão e o recurso que cabe contra cada um.** A tabela que liga cada inciso do art. 1.030 do CPC ao recurso cabível, o texto da lei e os precedentes do STF sobre a escolha estão em `references/recurso-cabivel.md`. Ler antes da primeira linha: o erro na escolha entre o agravo interno e o agravo em recurso extraordinário não se corrige depois.
 
-**Ação exigida:** antes da primeira linha, listar cada fundamento da decisão de inadmissão com o inciso do art. 1.030 em que se apóia. Havendo tema de repercussão geral entre eles, redigir também o agravo interno, no mesmo prazo de quinze dias úteis, dirigido ao órgão que o regimento da origem indicar, com a distinção do Grupo F. O erro na escolha não se corrige depois.
+**Ação exigida:** antes da primeira linha, listar cada fundamento da decisão de inadmissão com o inciso do art. 1.030 em que se apóia. Havendo tema de repercussão geral entre eles, redigir também o agravo interno, no mesmo prazo de quinze dias úteis, dirigido ao órgão que o regimento da origem indicar, com o distinguishing (distinção: demonstrar que o caso difere do precedente ou do tema aplicado) do Grupo F. O erro na escolha não se corrige depois.
 
 **2.2 Ler a decisão de inadmissão**
 
