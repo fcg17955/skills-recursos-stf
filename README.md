@@ -55,6 +55,10 @@ Os textos de lei, súmula, tema e precedente foram lidos na fonte oficial nas da
 
 As skills foram redigidas com o Claude, assistente de inteligência artificial da Anthropic, no aplicativo Claude e no Claude Code; os registros de trabalho mostram os modelos Claude Opus 5.5, Claude Fable 5.1 e Claude Fable 5.2. O autor dirigiu, revisou e aprovou cada regra, e responde pelo conteúdo. Nenhuma outra ferramenta de inteligência artificial foi usada na redação destas duas skills.
 
+## Colaboradores
+
+Relatos de erro e propostas de alteração são bem-vindos, nas condições do arquivo `CONTRIBUTING.md`. Cada proposta aceita será creditada aqui, abaixo do autor, com o nome de quem a escreveu. Ainda não há colaboradores.
+
 ## Sobre o autor
 
 Fernando Cordioli Garcia é bacharel em Direito pela Universidade do Planalto Catarinense (2003), especialista em Direito Material e Processual Civil e em Direito e Gestão Judiciária para Magistrados. Foi advogado, inscrito na OAB/SC sob o n.º 19.604, de 2004 a 2007, e Juiz de Direito do Tribunal de Justiça de Santa Catarina de 2007 a 2016. Pesquisa Direitos Humanos e a Lei Orgânica da Magistratura Nacional.
