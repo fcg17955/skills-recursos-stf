@@ -22,18 +22,18 @@ python scripts/conferir_quadro_de_prova.py quadro.md --autos pasta_dos_textos_ex
 
 As duas skills se completam e se instalam juntas.
 
-No Claude Code, registra-se este repositório como catálogo de pacotes (*marketplace*, no vocabulário do programa) e instala-se o pacote das duas skills:
+No Claude Code, registra-se este repositório como marketplace (catálogo de plugins, que são pacotes de extensão) e instala-se o plugin das duas skills:
 
 ```
 /plugin marketplace add fcg17955/skills-recursos-stf
 /plugin install recursos-stf@skills-recursos-stf
 ```
 
-Sem o catálogo, basta copiar cada pasta para `~/.claude/skills/`.
+Sem o sistema de plugins, basta copiar cada pasta para `~/.claude/skills/`.
 
 No aplicativo do Claude (claude.ai e aplicativo de computador), compacta-se cada pasta em arquivo `.zip`, com o `SKILL.md` dentro da pasta, e envia-se o arquivo pela página de envio da conta, https://claude.ai/plugins/new/upload, que aceita o .zip com o SKILL.md; a execução de código precisa estar ligada na conta. O passo a passo oficial está em https://support.claude.com/en/articles/12512180-using-skills-in-claude.
 
-Pela API do Claude, envia-se cada pasta pelo serviço `/v1/skills`, e a requisição lista a skill em `container.skills`, com a ferramenta de execução de código ligada, conforme https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.
+Pela API do Claude, envia-se cada pasta pelos endpoints (endereços do serviço) `/v1/skills`, e a requisição lista a skill em `container.skills`, com a ferramenta de execução de código ligada, conforme https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.
 
 Em outro assistente compatível com o formato Agent Skills, copia-se cada pasta para o diretório de skills que o assistente indicar.
 
