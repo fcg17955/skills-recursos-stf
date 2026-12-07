@@ -8,6 +8,8 @@ A skill de agravo em recurso extraordinário passou a chamar-se `agravo-re-stf-c
 
 No mesmo dia, o repositório passou a aceitar relatos de erro e propostas de alteração, nas condições do `CONTRIBUTING.md`, e o README ganhou a seção "Colaboradores".
 
+No mesmo dia, o repositório recebeu o arquivo CITATION.cff, com os dados para citar as skills, que o GitHub mostra no botão "Cite this repository", e a versão foi marcada como publicação (release) no GitHub.
+
 ## Versão 1.0.0, de 07/12/2026
 
 Primeira publicação das skills `recurso-extraordinario-stf-cordioli` e `agravo-re-stf-br` (nome que a skill tinha nesta versão), com o programa `conferir_quadro_de_prova.py` e o ensaio `tests/teste_regressao.py`. Os textos de lei, súmula, tema e precedente foram lidos na fonte oficial nas datas que cada arquivo registra, a última em 07/12/2026.
