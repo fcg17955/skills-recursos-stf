@@ -47,7 +47,7 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 - O fato está a serviço da tese: nenhuma seção começa com narrativa ou histórico.
 - Use tempo verbal uniforme por bloco lógico: presente do indicativo para a tese sobre o vício do ato impugnado; pretérito perfeito para atos processuais delimitados no tempo; futuro do pretérito para condicionais.
 - Referencie cada afirmação fática com o documento nos autos que a ampara.
-- Cite precedentes com número, relator, Tema e data — nunca de memória.
+- Cite precedentes com número, Relator, Tema e data — nunca de memória.
 - O argumento técnico preciso não tem resposta; o argumento genérico tem.
 
 ---
@@ -59,9 +59,9 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 - Não gere DOCX ou PDF sem ordem expressa do usuário — a peça permanece em Markdown.
 - Não cite artigo de lei ordinária como fundamento principal — a violação deve ser à CR.
 - Não afirme hipossuficiência ou capacidade contributiva sem documento nos autos que as comprove.
-- Não confunda decisão monocrática de ministro relator com condenação de primeira instância.
+- Não confunda decisão monocrática de Ministro Relator com condenação de primeira instância.
 - Não insira tese investigativa reservada para a via internacional.
-- Não trate Tema de repercussão geral negada como obstáculo intransponível sem construir o distinguishing factual, no recurso que lhe cabe (agravo interno na origem, SKILL.md, § 2.1).
+- Não trate Tema de repercussão geral negada como obstáculo intransponível sem construir a distinção de fato, no recurso que lhe cabe (agravo interno na origem, SKILL.md, § 2.1).
 - Não desenvolva argumentação autônoma de direito internacional na peça do ARE.
 
 ---
@@ -80,10 +80,10 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 
 **Admissibilidade**
 - [ ] O prazo foi calculado em dias úteis (arts. 219 e 1.003, § 5º, do CPC), com o feriado local comprovado no ato da interposição (art. 1.003, § 6º)?
-- [ ] O endereçamento está correto (Interposição ao presidente do tribunal; Razões ao STF)?
+- [ ] O endereçamento está correto (Interposição ao Presidente do Tribunal; Razões ao STF)?
 - [ ] Cada fundamento da inadmissão foi impugnado individualmente?
 - [ ] Para cada súmula: a hipótese de afastamento correta foi aplicada?
-- [ ] Para cada Tema de repercussão geral: o distinguishing factual foi construído no agravo interno, ou no agravo regimental se o tema foi aplicado pelo relator já no Supremo?
+- [ ] Para cada Tema de repercussão geral: a distinção de fato foi construída no agravo interno, ou no agravo regimental se o tema foi aplicado pelo Relator já no Supremo?
 - [ ] O prequestionamento tem fórmula literal nos embargos, com transcrição dos trechos?
 - [ ] O RE original tem tópico formal de repercussão geral?
 

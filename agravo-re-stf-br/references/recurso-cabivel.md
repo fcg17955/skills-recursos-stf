@@ -2,12 +2,12 @@
 
 **2.1 Identificar o fundamento da inadmissão e o recurso que cabe contra cada um**
 
-O recurso não se escolhe pelo nome da súmula ou do tema que a decisão cita, e sim pelo inciso do art. 1.030 do CPC em que a presidência ou a vice-presidência da origem se apoiou para cada fundamento. Cada fundamento recebe o recurso que a lei lhe dá:
+O recurso não se escolhe pelo nome da súmula ou do tema que a decisão cita, e sim pelo inciso do art. 1.030 do CPC em que a Presidência ou a Vice-Presidência da origem se apoiou para cada fundamento. Cada fundamento recebe o recurso que a lei lhe dá:
 
 | Fundamento da decisão da origem | Base legal | Recurso cabível |
 |---|---|---|
-| Requisito geral de admissibilidade: súmula clássica (279, 280, 282, 283, 284, 356, 636 e outras), intempestividade, preparo, falta de tópico de repercussão geral | Art. 1.030, V | Agravo em recurso extraordinário (art. 1.042), dirigido ao presidente ou ao vice-presidente da origem e julgado pelo Supremo; impugna cada fundamento (§ 6) |
-| Tema de repercussão geral sem repercussão reconhecida, ou acórdão conforme tese fixada em repercussão geral, inclusive os Temas 181, 339 e 660 | Art. 1.030, I, "a" | Agravo interno ao colegiado do próprio tribunal de origem (art. 1.030, § 2º, e art. 1.021); o distinguishing do tema faz-se nele (`references/sumulas-defensivas-stf.md`, Grupo F) |
+| Requisito geral de admissibilidade: súmula clássica (279, 280, 282, 283, 284, 356, 636 e outras), intempestividade, preparo, falta de tópico de repercussão geral | Art. 1.030, V | Agravo em recurso extraordinário (art. 1.042), dirigido ao Presidente ou ao Vice-Presidente da origem e julgado pelo Supremo; impugna cada fundamento (§ 6) |
+| Tema de repercussão geral sem repercussão reconhecida, ou acórdão conforme tese fixada em repercussão geral, inclusive os Temas 181, 339 e 660 | Art. 1.030, I, "a" | Agravo interno ao colegiado do próprio Tribunal de origem (art. 1.030, § 2º, e art. 1.021); a distinção do tema faz-se nele (`references/sumulas-defensivas-stf.md`, Grupo F) |
 | Acórdão conforme tese de recursos repetitivos | Art. 1.030, I, "b" | Agravo interno na origem (art. 1.030, § 2º) |
 | Sobrestamento à espera do julgamento de tema | Art. 1.030, III | Agravo interno na origem (art. 1.030, § 2º) |
 | Decisão mista: tema de repercussão geral e fundamento autônomo do inciso V | Art. 1.030, I, "a", e V | Os dois recursos, no mesmo prazo, cada um contra a parte da decisão que lhe toca |
