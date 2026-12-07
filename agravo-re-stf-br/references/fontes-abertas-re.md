@@ -72,7 +72,7 @@ A skill é um roteiro de 83 linhas no nível de manual; o que vale para nós é 
 
 - **Regimento Interno**: Capítulo V, "Do Recurso Extraordinário", arts. 321 a 329 (exemplar, p. 140-156). Art. 321, § 4º: o RE não tem efeito suspensivo. Art. 322, parágrafo único: conceito de repercussão geral. Art. 323 e 324: sessão eletrônica, prazo de seis dias úteis (Emenda Regimental n.º 58/2022). Art. 326: decisão de inexistência de repercussão geral é irrecorrível. Art. 327: a Presidência recusa recurso sem preliminar formal e fundamentada de repercussão geral e recurso sobre matéria já tida por sem repercussão, salvo tese revista ou em revisão. Art. 69: prevenção. O exemplar traz, para cada artigo, as redações anteriores com a emenda que as alterou; citar sempre a redação vigente, a última de cada bloco.
 - **Bibliografia "Repercussão geral 15 anos" (maio de 2022)**: lista livros, artigos, legislação e julgados por assunto; é o ponto de partida para achar doutrina sobre repercussão geral antes de qualquer busca na internet. Quando o item trouxer endereço eletrônico, abrir e conferir antes de citar; a lista registra a obra, não garante acesso livre a ela.
-- **Boletim de Repercussão Geral**: teses fixadas por Tema; serve para a distinção do § 6, Grupo F, e para conferir se o Tema invocado pela origem existe com o alcance alegado.
+- **Boletim de Repercussão Geral**: teses fixadas por Tema; serve para o distinguishing (distinção: demonstrar que o caso difere do precedente ou do tema aplicado) do § 6, Grupo F, e para conferir se o Tema invocado pela origem existe com o alcance alegado.
 
 ### 3.5 Dissertações da USP (acesso público; só citação curta ou "Cf.")
 

@@ -61,7 +61,7 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 - Não afirme hipossuficiência ou capacidade contributiva sem documento nos autos que as comprove.
 - Não confunda decisão monocrática de Ministro Relator com condenação de primeira instância.
 - Não insira tese investigativa reservada para a via internacional.
-- Não trate Tema de repercussão geral negada como obstáculo intransponível sem construir a distinção de fato, no recurso que lhe cabe (agravo interno na origem, SKILL.md, § 2.1).
+- Não trate Tema de repercussão geral negada como obstáculo intransponível sem construir o distinguishing factual (distinção: demonstrar que o caso difere do precedente ou do tema aplicado), no recurso que lhe cabe (agravo interno na origem, SKILL.md, § 2.1).
 - Não desenvolva argumentação autônoma de direito internacional na peça do ARE.
 
 ---
@@ -83,7 +83,7 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 - [ ] O endereçamento está correto (Interposição ao Presidente do Tribunal; Razões ao STF)?
 - [ ] Cada fundamento da inadmissão foi impugnado individualmente?
 - [ ] Para cada súmula: a hipótese de afastamento correta foi aplicada?
-- [ ] Para cada Tema de repercussão geral: a distinção de fato foi construída no agravo interno, ou no agravo regimental se o tema foi aplicado pelo Relator já no Supremo?
+- [ ] Para cada Tema de repercussão geral: o distinguishing factual foi construído no agravo interno, ou no agravo regimental se o tema foi aplicado pelo Relator já no Supremo?
 - [ ] O prequestionamento tem fórmula literal nos embargos, com transcrição dos trechos?
 - [ ] O RE original tem tópico formal de repercussão geral?
 

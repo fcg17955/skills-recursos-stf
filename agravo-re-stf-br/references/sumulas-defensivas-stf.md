@@ -104,7 +104,7 @@ Aplicação quase obsoleta. Se invocada analogicamente para recusar a tese como 
 
 **Súmula 286** — *Não se conhece do recurso extraordinário fundado em divergência jurisprudencial, quando a orientação do plenário do STF já se firmou no mesmo sentido da decisão recorrida.*
 
-Raramente relevante hoje. Demonstre a distinção de fato do precedente plenário invocado, ou que ele foi superado por julgamento posterior.
+Raramente relevante hoje. Demonstre o distinguishing factual (distinção: demonstrar que o caso difere do precedente ou do tema aplicado) do precedente plenário invocado, ou que ele foi superado por julgamento posterior.
 
 ---
 
@@ -172,12 +172,12 @@ Específica. O afastamento só se aplica se a súmula for invocada por analogia 
 
 ### Grupo F — Temas de repercussão geral negada
 
-Quando o Tribunal de origem nega seguimento ao RE com base no art. 1.030, I, "a", aplicando tema de repercussão geral, o recurso cabível é o agravo interno ao colegiado da própria origem (art. 1.030, § 2º), e não o agravo em recurso extraordinário, que nesse ponto é erro grosseiro (SKILL.md, § 2.1, com os precedentes). É no agravo interno que se faz a **distinção de fato**: demonstre que o caso concreto não se amolda à hipótese do tema. A mesma distinção serve no agravo regimental ao Supremo quando o Relator do agravo em recurso extraordinário, já no Tribunal, aplica o tema por decisão monocrática, como no ARE 1.560.482 AgR (Segunda Turma, Relator o Ministro Edson Fachin, 15/09/2025). Não trate nenhum tema de repercussão geral como obstáculo intransponível antes de fazer esse exame.
+Quando o Tribunal de origem nega seguimento ao RE com base no art. 1.030, I, "a", aplicando tema de repercussão geral, o recurso cabível é o agravo interno ao colegiado da própria origem (art. 1.030, § 2º), e não o agravo em recurso extraordinário, que nesse ponto é erro grosseiro (SKILL.md, § 2.1, com os precedentes). É no agravo interno que se faz o **distinguishing factual**: demonstre que o caso concreto não se amolda à hipótese do tema. O mesmo distinguishing serve no agravo regimental ao Supremo quando o Relator do agravo em recurso extraordinário, já no Tribunal, aplica o tema por decisão monocrática, como no ARE 1.560.482 AgR (Segunda Turma, Relator o Ministro Edson Fachin, 15/09/2025). Não trate nenhum tema de repercussão geral como obstáculo intransponível antes de fazer esse exame.
 
 **Tema 660** (ARE 748.371/MT, Rel. Min. Gilmar Mendes, j. 06/06/2013)
 O Tema declara a natureza infraconstitucional da "questão da ofensa aos princípios do contraditório, da ampla defesa, do devido processo legal e dos limites à coisa julgada", e o título o delimita: "quando o julgamento da causa depender de prévia análise da adequada aplicação das normas infraconstitucionais" (texto lido na fonte em 20/10/2026, conforme a skill `recurso-extraordinario-stf-cordioli`, § 3).
 
-É o Tema mais utilizado para bloquear REs que invocam o art. 5º, LIV e LV. A distinção pode ser construída em duas frentes:
+É o Tema mais utilizado para bloquear REs que invocam o art. 5º, LIV e LV. O distinguishing pode ser construído em duas frentes:
 
 - **Frente 1 — Violação direta, sem intermediário infraconstitucional:** o Tema 660 pressupõe que a aferição da violação exija análise prévia de norma infraconstitucional. Se o fato incontroverso demonstra a violação constitucional diretamente, sem esse passo intermediário, o Tema não incide.
 - **Frente 2 — Vício orgânico do processo decisório do Tribunal:** quando o vício é da própria conduta do Tribunal (fundamentação omissa, decisão surpresa, prova ilicitamente obtida pelo Estado) e não decorre da aplicação de lei ordinária, a violação é constitucional direta — o Tema 660 não alcança essa hipótese.
@@ -185,9 +185,9 @@ O Tema declara a natureza infraconstitucional da "questão da ofensa aos princí
 **Tema 339** (AI 791.292 QO-RG, Plenário, Rel. Min. Gilmar Mendes, 23/06/2010 — repercussão geral reconhecida; é o paradigma que o próprio Supremo indica nas ementas que remetem ao tema, lidas em 07/12/2026)
 O art. 93, IX, da CR exige decisão fundamentada, "ainda que sucintamente, sem determinar, contudo, o exame pormenorizado de cada uma das alegações ou provas" (texto lido na fonte em 20/10/2026, conforme a skill `recurso-extraordinario-stf-cordioli`, § 3).
 
-O Tema 339 reconheceu a repercussão geral — existe para proteger o recorrente, não para bloqueá-lo. Quando o Tribunal de origem o invoca para dizer que "fundamentação sucinta basta", construa a distinção demonstrando que o acórdão recorrido não tem fundamentação sucinta — tem fundamentação meramente aparente, que é vício diferente e mais grave. Fundamentação sucinta enfrenta o argumento, ainda que brevemente. Fundamentação aparente cita norma ou precedente sem demonstrar adequação ao caso, ou afirma fato contrário à prova — art. 489, §1º, IV e V, do CPC.
+O Tema 339 reconheceu a repercussão geral — existe para proteger o recorrente, não para bloqueá-lo. Quando o Tribunal de origem o invoca para dizer que "fundamentação sucinta basta", construa o distinguishing demonstrando que o acórdão recorrido não tem fundamentação sucinta — tem fundamentação meramente aparente, que é vício diferente e mais grave. Fundamentação sucinta enfrenta o argumento, ainda que brevemente. Fundamentação aparente cita norma ou precedente sem demonstrar adequação ao caso, ou afirma fato contrário à prova — art. 489, §1º, IV e V, do CPC.
 
-**Outros Temas de repercussão geral negada:** verifique na base de dados do STF se o Tema invocado efetivamente negou repercussão geral para a hipótese do caso concreto; construa a distinção a partir das diferenças fáticas e jurídicas entre o caso concreto e o paradigma do Tema.
+**Outros Temas de repercussão geral negada:** verifique na base de dados do STF se o Tema invocado efetivamente negou repercussão geral para a hipótese do caso concreto; construa o distinguishing a partir das diferenças fáticas e jurídicas entre o caso concreto e o leading case (caso paradigma) do Tema.
 
 ---
 
@@ -196,6 +196,6 @@ O Tema 339 reconheceu a repercussão geral — existe para proteger o recorrente
 O RE precisa conter, em tópico próprio e fundamentado, a demonstração da repercussão geral (art. 1.035, §2º, CPC; RISTF art. 327). Se o tópico faltar ou for genérico, essa é a inadmissão. A estrutura correta:
 1. **Enuncie a tese** no formato usado pelo STF: *"Saber se [conduta específica], à luz do art. [X] da CR, configura [violação] e gera [consequência]."*
 2. **Demonstre a transcendência:** a tese vai além do caso — afeta número relevante de jurisdicionados, envolve questão institucional, ou o acórdão contraria súmula ou jurisprudência dominante do STF (art. 1.035, §3º, I — repercussão geral presumida nesse caso).
-3. **Verifique a ausência de tese fixada:** se o STF já negou repercussão geral ao tema, o caminho é a distinção, não novo pedido de reconhecimento.
+3. **Verifique a ausência de tese fixada:** se o STF já negou repercussão geral ao tema, o caminho é distinguishing, não novo pedido de reconhecimento.
 
 ---
