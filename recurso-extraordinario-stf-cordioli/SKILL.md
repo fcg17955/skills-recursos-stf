@@ -5,7 +5,7 @@ license: CC-BY-4.0
 compatibility: Python 3 para scripts/conferir_quadro_de_prova.py e scripts/conferir_peca_stf.py.
 metadata:
   author: Fernando Cordioli Garcia
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Recurso extraordinário ao Supremo Tribunal Federal — método

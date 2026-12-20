@@ -2,6 +2,12 @@
 
 Cada versão diz a data, o que mudou e a data em que as fontes foram relidas. O número tem três partes: a primeira muda quando o método muda a ponto de o trabalho feito pela versão anterior precisar de revisão; a segunda, quando entra regra ou programa novo; a terceira, quando se corrige erro ou se atualiza fonte.
 
+## Versão 1.4.1, de 20/12/2026
+
+Foram lidos por inteiro, na pesquisa de jurisprudência do Supremo Tribunal Federal (https://jurisprudencia.stf.jus.br), os doze acórdãos do Tribunal que as skills ainda citavam sem constar da lista `references/precedentes-lidos.md`: Rcl 99.545 AgR, com os embargos de declaração, Rcl 74.882 AgR-ED, Rcl 86.996 AgR, Rcl 90.423 AgR, Rcl 96.417 ED-AgR, ARE 1.570.471 AgR-segundo, HC 213.330 AgR, ARE 993.407, ARE 1.608.071 AgR, AI 624.337 AgR, ARE 713.213 AgR e ARE 680.288 AgR. Onze entraram na lista, cada um com o uso e o limite, e o ARE 680.288 AgR passou ao grupo dos que não se citam, porque não trata da matéria para a qual vinha citado. Com isso, o programa `scripts/conferir_peca_stf.py`, rodado em todos os arquivos das duas skills, não acusa mais nenhum precedente fora da lista.
+
+A leitura mudou três pontos do texto. O ARE 993.407 deixou de ser dado como acórdão que fala em cinco dias: é a ementa dele que fala em cinco, ao passo que o voto condutor fixa os quinze dias corridos do agravo em matéria penal, e por isso se cita o voto, com a página. O item sobre a questão superveniente sem prequestionamento, em `references/fontes-abertas-re.md`, foi reescrito a partir dos acórdãos, e saiu dele o acórdão do Superior Tribunal de Justiça que os citava e que não foi lido. Na skill de agravo, os parágrafos de `references/recurso-cabivel.md` sobre a preclusão do recurso extraordinário interposto depois do recurso especial e sobre as Justiças especializadas ficaram iguais aos de `references/pressupostos-stf.md`, da skill do recurso extraordinário, com as páginas, e o RE 1.588.642 deixou de ser dado ali como precedente do cabimento.
+
 ## Versão 1.4.0, de 20/12/2026
 
 Esta versão reúne a 1.3.0, que não chegou a ser publicada com número próprio, e a leitura por inteiro, do relatório ao último voto, dos acórdãos que as duas skills citam sobre a negativa de seguimento por tema, a reclamação, a premissa de fato equivocada, os Temas 181, 339, 660 e 895, a última instância, os prazos e as súmulas antigas, feita em 19 e 20/12/2026 na pesquisa de jurisprudência do Supremo Tribunal Federal (https://jurisprudencia.stf.jus.br) e na do Superior Tribunal de Justiça (https://scon.stj.jus.br).
