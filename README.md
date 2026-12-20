@@ -58,7 +58,7 @@ Em outro assistente compatível com o formato Agent Skills, copia-se cada pasta 
 
 ## Datas e ortografia
 
-Os textos de lei, súmula, tema e precedente foram lidos na fonte oficial nas datas que cada arquivo registra, a última em 07/12/2026. A ortografia é a anterior ao Acordo Ortográfico de 1990 (idéia, seqüência, vôo).
+Os textos de lei, súmula, tema e precedente foram lidos na fonte oficial nas datas que cada arquivo registra, a última em 20/12/2026. A ortografia é a anterior ao Acordo Ortográfico de 1990 (idéia, seqüência, vôo).
 
 ## Elaboração
 
@@ -70,7 +70,7 @@ Relatos de erro e propostas de alteração são bem-vindos, nas condições do a
 
 ## Sobre o autor
 
-Fernando Cordioli Garcia é bacharel em Direito pela Universidade do Planalto Catarinense (2003), especialista em Direito Material e Processual Civil e em Direito e Gestão Judiciária para Magistrados. Foi advogado, inscrito na OAB/SC sob o n.º 19.604, de 2004 a 2007, e Juiz de Direito do Tribunal de Justiça de Santa Catarina de 2007 a 2016. Pesquisa Direitos Humanos e a Lei Orgânica da Magistratura Nacional.
+Fernando Cordioli Garcia é Bacharel em Direito pela Universidade do Planalto Catarinense (2003), Especialista em Direito Material e Processual Civil e em Direito e Gestão Judiciária para Magistrados. Foi Advogado, inscrito na OAB/SC sob o n.º 19.604, de 2004 a 2007, e Juiz de Direito do Tribunal de Justiça de Santa Catarina de 2007 a 2016. Pesquisa Direitos Humanos e a Lei Orgânica da Magistratura Nacional.
 
 Currículo Lattes: https://lattes.cnpq.br/9630173863817943
 ORCID: https://orcid.org/0009-0005-8207-3581
