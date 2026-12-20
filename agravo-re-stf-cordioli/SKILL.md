@@ -1,11 +1,11 @@
 ---
 name: agravo-re-stf-cordioli
-description: "Redigir e revisar Agravo em Recurso Extraordinário (ARE, art. 1.042 CPC) contra inadmissão de RE por qualquer tribunal (TJ, TRF, TRT, TRE, STJ, TST, TSE, turmas recursais). Acionar em: ARE, negativa de seguimento de RE, jurisprudência defensiva do STF, Temas 660/339, art. 1.030 CPC, agravo interno do art. 1.030, § 2º, decisão de inadmissão mista, repercussão geral, prequestionamento, estratégia recursal constitucional, consulta de andamento/peças de ARE ou Reclamação já em trâmite no STF."
+description: "Redigir e revisar Agravo em Recurso Extraordinário (ARE, art. 1.042 CPC) contra inadmissão de RE interposto de causa decidida em única ou última instância (TJ, TRF, STJ, STM, TST, TSE, turmas recursais, juiz de primeiro grau em causa de alçada). Acionar em: ARE, negativa de seguimento de RE, jurisprudência defensiva do STF, Temas 660/339, art. 1.030 CPC, agravo interno do art. 1.030, § 2º, decisão de inadmissão mista, repercussão geral, prequestionamento, estratégia recursal constitucional, consulta de andamento/peças de ARE ou Reclamação já em trâmite no STF."
 license: CC-BY-4.0
 compatibility: Python 3 para scripts/conferir_quadro_de_prova.py; PyMuPDF para ler os PDFs dos autos.
 metadata:
   author: Fernando Cordioli Garcia
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Agravo em recurso extraordinário — método de trabalho
@@ -18,8 +18,8 @@ Autor: Fernando Cordioli Garcia; licença Creative Commons Atribuição 4.0 Inte
 
 **Recurso extraordinário:** a interposição e as razões do RE e as contra-razões seguem a skill `recurso-extraordinario-stf-cordioli`, publicada no mesmo repositório; esta skill rege o agravo contra a inadmissão.
 
-Aplica-se ao ARE contra inadmissão de RE proveniente de qualquer tribunal: TJ, TRF,
-TRT, TRE, STJ, TST, TSE ou Turma Recursal (JEF ou JEC). A peça resolve dois
+Aplica-se ao ARE contra inadmissão de RE interposto de causa decidida em única ou última instância (CR, art. 102, III): acórdão de TJ, TRF,
+STJ, STM, TST ou TSE, de Turma Recursal (JEF ou JEC) e decisão de juiz de primeiro grau nas causas de alçada (Súmula 640/STF). O critério não é o nome do tribunal, e sim o esgotamento dos recursos ordinários da origem (Súmula 281/STF): não cabe RE direto contra acórdão de TRT ou de TRE, contra decisão monocrática nem contra a parte do acórdão ainda sujeita a embargos infringentes. O recurso especial não entra nessa conta: na Justiça comum, RE e recurso especial se interpõem ao mesmo tempo contra o mesmo acórdão, em petições distintas; inadmitidos os dois, cabe um agravo para cada um (CPC, arts. 1.029, 1.031 e 1.042, § 6º). A regra inteira, com os textos e os precedentes, está em `references/recurso-cabivel.md`, § 2.0. A peça resolve dois
 problemas seqüenciais: (1) vencer a barreira da admissibilidade defensiva; (2)
 demonstrar a violação constitucional de fundo. Nenhum pode ser sacrificado ao outro.
 
@@ -87,7 +87,7 @@ Quando o texto de uma página vier ilegível, rasterize-a e leia visualmente com
 
 - Quais dispositivos constitucionais foram invocados expressamente nos embargos de declaração.
 - A fórmula foi explícita (literal) ou implícita? Se implícita, há risco — o STF não admite prequestionamento implícito.
-- Se o prequestionamento for deficiente, trate-o antes de qualquer outro argumento: demonstre que os embargos foram opostos com invocação expressa dos dispositivos constitucionais e invoque o art. 1.025 do CPC/2015, que considera prequestionada a matéria quando os embargos foram opostos ainda que o Tribunal permaneça omisso.
+- Se o prequestionamento for deficiente, trate-o antes de qualquer outro argumento: demonstre que os embargos foram opostos com invocação expressa dos dispositivos constitucionais e invoque o art. 1.025 do CPC/2015, que só considera incluídos no acórdão os elementos suscitados nos embargos se o Supremo reconhecer erro, omissão, contradição ou obscuridade; por isso o recurso extraordinário alega e demonstra também o vício do acórdão dos embargos (CR, art. 93, IX; CPC, arts. 489, § 1º, e 1.022). A Súmula 356 continua aplicada a quem não opôs os embargos.
 
 **2.5 Inventariar os documentos nos autos**
 
@@ -114,7 +114,7 @@ Este filtro é interno — nunca aparece na peça.
 
 Se o usuário não forneceu, pergunte tudo de uma vez — não em turnos:
 
-1. Número do processo e **qual Tribunal de origem** (TJ, TRF, TRT, TRE, STJ, TST, TSE, Turma Recursal JEF/JEC).
+1. Número do processo e **qual Tribunal de origem** (TJ, TRF, STJ, STM, TST, TSE, Turma Recursal JEF/JEC ou juiz de primeiro grau em causa de alçada); se a decisão recorrida esgotou os recursos ordinários da origem; e se houve recurso especial interposto junto, com o que se decidiu sobre a admissão dele.
 2. Fundamentos exatos da inadmissão — súmulas invocadas, Temas de repercussão geral, artigos do CPC — e o inciso do art. 1.030 em que a decisão se apoiou para cada um, que decide entre agravo interno e agravo em recurso extraordinário (§ 2.1).
 3. Causas de pedir autônomas do processo principal — cada causa gera tese constitucional separada.
 4. Estado do prequestionamento: os embargos de declaração invocaram os dispositivos constitucionais com fórmula literal?
@@ -159,7 +159,7 @@ PARTE 2 — Razões do Agravo (endereçadas ao STF)
 
 O tratamento de cada súmula e obstáculo (279, 280, 282, 283, 284, 356, 636; Temas 660 e
 339; prequestionamento; repercussão geral) está em
-**`references/sumulas-defensivas-stf.md`**, com a fórmula de afastamento de cada uma.
+**`references/sumulas-defensivas-stf.md`**, com a fórmula de afastamento de cada uma. O mesmo arquivo traz, no Grupo H, o catálogo integral das súmulas do STF sobre o recurso extraordinário e o agravo, com o texto oficial inteiro de cada uma e o estado (vigente, superada ou cancelada), para que a peça reconheça a súmula superada que a decisão de inadmissão aplicar e a impugne pela razão da superação.
 Abrir SEMPRE ao redigir: a peça de ARE vive ou morre nesse enfrentamento, e afastar
 súmula por fórmula genérica é o erro que mais custa inadmissão.
 
@@ -193,7 +193,10 @@ O método, os dois quadros e as nove travas de segurança estão em `references/
 | Ponto | Referência |
 |---|---|
 | Cabimento do RE de Turma Recursal | Súmula 640/STF |
-| Prequestionamento ficto | Art. 1.025, CPC; Súmula 356/STF |
+| RE e recurso especial contra o mesmo acórdão da Justiça comum | Interposição ao mesmo tempo, em petições distintas: CPC, arts. 1.029 e 1.031; Súmula 126/STJ; um agravo para cada recurso inadmitido: art. 1.042, § 6º |
+| RE contra acórdão do STJ em recurso especial | Só por questão constitucional surgida no julgamento do STJ: RE 1.603.593 ED-AgR (Primeira Turma, 31/08/2026) |
+| Prequestionamento ficto, que depende de o Supremo reconhecer o vício do acórdão dos embargos | Art. 1.025, CPC; Súmula 356/STF |
+| Prazo do agravo do art. 1.042 | Cível: quinze dias úteis (CPC, arts. 219 e 1.003, § 5º); penal: quinze dias corridos (CPP, art. 798; HC 172.492 AgR, Segunda Turma, 27/03/2020); eleitoral: três dias (Código Eleitoral, art. 282) |
 | Fundamentação aparente | Art. 93, IX, CR; art. 489, §1º, IV-V, CPC |
 | Repercussão geral presumida (acórdão contrário à súmula STF) | Art. 1.035, §3º, I, CPC |
 | Inadmissão por tema de repercussão geral, inclusive Temas 181, 339 e 660 | Agravo interno na origem: art. 1.030, I, "a", e § 2º, CPC; Rcl 99.545 AgR (Segunda Turma, 26/10/2026) |

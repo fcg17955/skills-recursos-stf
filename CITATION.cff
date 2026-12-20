@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Se usar ou adaptar este material, cite-o com os dados abaixo."
 type: software
 title: "Skills de recurso aos Tribunais Superiores: recurso extraordinário e agravo em recurso extraordinário"
-version: 1.0.1
-date-released: 2026-12-07
+version: 1.1.0
+date-released: 2026-12-15
 license: CC-BY-4.0
 repository-code: "https://github.com/fcg17955/skills-recursos-stf"
 authors:

@@ -79,8 +79,9 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 - [ ] Ficou fora da peça toda linha reprovada ou duvidosa, e a lista do que ficou fora foi entregue ao titular?
 
 **Admissibilidade**
-- [ ] O prazo foi calculado em dias úteis (arts. 219 e 1.003, § 5º, do CPC), com o feriado local comprovado no ato da interposição (art. 1.003, § 6º)?
+- [ ] O prazo foi contado pelo regime do caso: quinze dias úteis no cível (arts. 219 e 1.003, § 5º, do CPC); quinze dias corridos no penal (CPP, art. 798), com a suspensão de 20 de dezembro a 20 de janeiro do art. 798-A do CPP e as suas exceções; três dias no eleitoral (Código Eleitoral, art. 282)? O feriado local foi comprovado no ato da interposição (art. 1.003, § 6º)?
 - [ ] O endereçamento está correto (Interposição ao Presidente ou ao Vice-Presidente do Tribunal, conforme o regimento; Razões ao STF)?
+- [ ] Havendo recurso especial interposto junto e também inadmitido, foi interposto um agravo para cada recurso (art. 1.042, § 6º, do CPC)?
 - [ ] Cada fundamento da inadmissão foi impugnado individualmente?
 - [ ] Para cada súmula: a hipótese de afastamento correta foi aplicada?
 - [ ] Para cada Tema de repercussão geral: o distinguishing factual foi construído no agravo interno, ou no agravo regimental se o tema foi aplicado pelo Relator já no Supremo?

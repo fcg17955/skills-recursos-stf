@@ -5,7 +5,7 @@ license: CC-BY-4.0
 compatibility: Python 3 para scripts/conferir_quadro_de_prova.py.
 metadata:
   author: Fernando Cordioli Garcia
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Recurso extraordinário ao Supremo Tribunal Federal — método
@@ -33,7 +33,7 @@ Autor: Fernando Cordioli Garcia; licença Creative Commons Atribuição 4.0 Inte
 
 ### 2.1. Petição de interposição
 
-Dirigida ao Presidente ou ao Vice-Presidente do Tribunal recorrido, em petição distinta da de eventual recurso especial (art. 1.029, *caput*, do CPC). Contém: a qualificação por remissão aos autos; o nome do recurso em linha própria; o acórdão recorrido, com as datas do julgamento e da publicação; a alínea do art. 102, III, da CR que autoriza o recurso (RISTF, art. 321); a contagem do prazo, com a prova do dia sem expediente; o preparo ou o pedido de gratuidade; os requerimentos de intimação para contra-razões, admissão e remessa; o fecho e as assinaturas. O que a interposição já diz não se repete nas razões.
+Dirigida ao Presidente ou ao Vice-Presidente do Tribunal recorrido, em petição distinta da de eventual recurso especial (art. 1.029, *caput*, do CPC), que se interpõe no mesmo prazo quando o acórdão tem também fundamento de lei federal suficiente (Súmula 126 do STJ; `references/pressupostos-stf.md`, "Última instância e recurso especial interposto junto"). Contém: a qualificação por remissão aos autos; o nome do recurso em linha própria; o acórdão recorrido, com as datas do julgamento e da publicação; a alínea do art. 102, III, da CR que autoriza o recurso (RISTF, art. 321); a contagem do prazo, com a prova do dia sem expediente; o preparo ou o pedido de gratuidade; os requerimentos de intimação para contra-razões, admissão e remessa; o fecho e as assinaturas. O que a interposição já diz não se repete nas razões.
 
 ### 2.2. Razões: ordem das seções
 
@@ -87,7 +87,7 @@ Contagem de decisões só entra quando mede a mesma questão do recurso, e a pe�
 
 ## 3. O que o STF diz sobre cada pressuposto: textos lidos na fonte
 
-O texto das Súmulas 279 a 284, 356, 399, 400 e 636, dos Temas 181, 339 e 660 e dos precedentes sobre premissa de fato equivocada, com a data da leitura de cada um, está em `references/pressupostos-stf.md`. Ler antes de redigir o cabimento e cada seção de mérito.
+O texto das Súmulas 279 a 284, 356, 399, 400 e 636, dos Temas 181, 339 e 660 e dos precedentes sobre premissa de fato equivocada, e a regra da última instância e da interposição do RE ao mesmo tempo que o recurso especial, com a data da leitura de cada um, está em `references/pressupostos-stf.md`. Ler antes de redigir o cabimento e cada seção de mérito.
 
 ## 4. Redação: a peça é oratória da parte
 
