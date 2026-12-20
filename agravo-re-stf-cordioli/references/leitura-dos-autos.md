@@ -32,7 +32,7 @@ print(f'{len(doc)} páginas em {saida}; páginas sem texto: {vazias}')
 "
 ```
 
-Cada PDF gera um arquivo de texto próprio, numa pasta só do caso, que guarda apenas os textos extraídos: quadro, minuta e nota ficam fora dela, porque o conferidor do quadro de prova lê essa pasta como os autos. As páginas que o comando lista como sem texto se rasterizam e se lêem na imagem antes de qualquer conclusão.
+Cada PDF gera um arquivo de texto próprio, em uma pasta só do caso, que guarda apenas os textos extraídos: quadro, minuta e nota ficam fora dela, porque o conferidor do quadro de prova lê essa pasta como os autos. As páginas que o comando lista como sem texto se rasterizam e se lêem na imagem antes de qualquer conclusão.
 
 Se PyMuPDF não estiver disponível, instale-o:
 ```bash

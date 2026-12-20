@@ -44,3 +44,11 @@
 ### Artigo no título que abre o texto
 
 No título que abre o texto (manchete, linha-fina, título de relatório, assunto de e-mail, primeira lâmina), nada foi apresentado antes: ali o definido só cabe para o nome próprio, para o termo que o próprio título já apresentou e para a parte de coisa já apresentada que o substantivo identifica; o resto entra pelo indefinido ou com o qualificativo que diz o que o objeto é. O intertítulo e o título de seção vêm depois do texto que apresenta o objeto e seguem a regra "Título como ementa"; o endereçamento e os títulos que a forma da peça impõe ficam fora.
+
+## Unanimidade e voto vencido
+
+**Quando se aplica:** a toda menção a julgamento de órgão colegiado. **Ação exigida:** não se escreve que a decisão foi "unânime" nem "por unanimidade", porque a unanimidade é o resultado comum dos julgamentos colegiados e nada informa; noticia-se o julgamento por maioria, com o nome de quem ficou vencido e o sentido do voto. A palavra só fica na transcrição de lei ou de decisão, como a do art. 1.021, § 4º, do CPC. **Conferência:** o programa `scripts/conferir_peca_stf.py` aponta cada ocorrência.
+
+## Contração com artigo indefinido
+
+**Quando se aplica:** a todo texto. **Ação exigida:** escreve-se "em um", "em uma", "de um" e "de uma", e não "num", "numa", "dum" e "duma", que pertencem ao registro falado. **Conferência:** o programa `scripts/conferir_peca_stf.py` aponta cada ocorrência de "num" e de "numa".

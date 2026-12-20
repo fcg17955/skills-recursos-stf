@@ -13,10 +13,10 @@ existem — não são intercambiáveis, e falhar em uma não significa falhar na
   (Por Número na Origem, Por Parte, Por Classe e Número). É falha do portal, não da rota — mas se
   falhar em todos os modos, não parar aí: seguir para a rota autenticada abaixo.
 - **Sistema de peticionamento autenticado** (`peticionamento.stf.jus.br`) — exige login do
-  titular com certificado digital ICP-Brasil (token USB); a autenticação precisa ser feita pelo
-  próprio titular diretamente na aba controlada pela sessão. Tokens CAS de sessões externas
+  advogado com certificado digital ICP-Brasil (token USB); a autenticação precisa ser feita pelo
+  próprio advogado diretamente na aba controlada pela sessão. Tokens CAS de sessões externas
   (URL com `?ticket=ST-...`) são de uso único e vinculados à sessão que os gerou — não podem
-  ser reaproveitados em outra aba; se o titular colar um desses endereços, explicar isso e pedir
+  ser reaproveitados em outra aba; se o advogado colar um desses endereços, explicar isso e pedir
   que ele faça login diretamente na aba, em vez de tentar consumir o ticket.
   Uma vez logado, a busca interna (`/consulta`, campo "Digite classe e número do processo")
   funciona de forma confiável mesmo quando o portal público falha. A página "Visualizar
@@ -27,7 +27,7 @@ existem — não são intercambiáveis, e falhar em uma não significa falhar na
   do diretório de downloads não mostrar o arquivo, aguardar e checar de novo antes de concluir
   que o arquivo não baixou.
 - **Se o Relator não corresponde ao sorteio esperado**, verificar prevenção (art. 69, caput,
-  RISTF): buscar, na mesma sessão autenticada, se o titular tem outro processo anterior — em
+  RISTF): buscar, na mesma sessão autenticada, se o cliente tem outro processo anterior — em
   especial uma Reclamação Constitucional — contra as mesmas partes, distribuído ao mesmo
   Relator. A prevenção explica a distribuição direta sem sorteio, e o processo conexo pode
   conter fundamentação ou histórico relevante que não está no ARE em si.

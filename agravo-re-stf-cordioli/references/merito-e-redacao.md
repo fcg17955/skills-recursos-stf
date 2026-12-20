@@ -61,7 +61,7 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 - Não afirme hipossuficiência ou capacidade contributiva sem documento nos autos que as comprove.
 - Não confunda decisão monocrática de Ministro Relator com condenação de primeira instância.
 - Não insira tese investigativa reservada para a via internacional.
-- Não trate Tema de repercussão geral negada como obstáculo intransponível sem construir o distinguishing factual (distinção: demonstrar que o caso difere do precedente ou do tema aplicado), no recurso que lhe cabe (agravo interno na origem, SKILL.md, § 2.1).
+- Não trate tema de repercussão geral aplicado na negativa de seguimento como obstáculo intransponível sem construir o distinguishing factual (distinção: demonstrar que o caso difere do precedente ou do tema aplicado), no recurso que lhe cabe (agravo interno na origem, SKILL.md, § 2.1).
 - Não desenvolva argumentação autônoma de direito internacional na peça do ARE.
 
 ---
@@ -76,7 +76,7 @@ Registre os tratados ratificados pelo Brasil que correspondem aos dispositivos c
 **Decisão que declara o que impede o mérito** (SKILL.md, § 16)
 - [ ] Cada declaração de barreira da decisão foi copiada entre aspas e conferida no documento do processo, lido por inteiro?
 - [ ] O quadro de prova passou pelo conferidor (`conferir_quadro_de_prova.py`, com a pasta dos autos) e pela segunda leitura independente?
-- [ ] Ficou fora da peça toda linha reprovada ou duvidosa, e a lista do que ficou fora foi entregue ao titular?
+- [ ] Ficou fora da peça toda linha reprovada ou duvidosa, e a lista do que ficou fora foi entregue ao cliente?
 
 **Admissibilidade**
 - [ ] O prazo foi contado pelo regime do caso: quinze dias úteis no cível (arts. 219 e 1.003, § 5º, do CPC); quinze dias corridos no penal (CPP, art. 798), com a suspensão de 20 de dezembro a 20 de janeiro do art. 798-A do CPP e as suas exceções; três dias no eleitoral (Código Eleitoral, art. 282)? O feriado local foi comprovado no ato da interposição (art. 1.003, § 6º)?

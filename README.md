@@ -12,21 +12,28 @@ As skills pressupõem a leitura integral dos autos, antes de qualquer diagnósti
 
 `agravo-re-stf-cordioli` rege o agravo do art. 1.042 do Código de Processo Civil — CPC contra a inadmissão do recurso extraordinário e o agravo interno do art. 1.030, § 2º, do CPC, cabível quando a inadmissão aplica tema de repercussão geral: a leitura dos autos, a escolha do recurso que cabe contra cada fundamento, a fórmula de afastamento de cada súmula defensiva do STF, o mérito, a consulta ao andamento no STF e o mesmo ataque à decisão que impede o julgamento do mérito.
 
-Cada SKILL.md traz o método e remete aos arquivos da pasta `references`, que o assistente lê só quando a tarefa pede, e à pasta `scripts`, com o programa `conferir_quadro_de_prova.py`. O programa confere o quadro em que a peça confronta a frase da decisão com o trecho do documento do processo. Ele exige a pasta dos textos extraídos dos autos e reprova a linha sem as cinco colunas, sem aspas, sem o nome do arquivo e a página, ou cujo trecho não está, palavra por palavra, no arquivo e na página indicados. O código de saída 0 só atesta essa coincidência: o programa não lê sentido, não decide se o julgador errou e não dispensa a leitura integral, a segunda leitura independente e a revisão do advogado. O ensaio `tests/teste_regressao.py` reúne os casos de ataque já conhecidos e roda a cada alteração do programa. O programa requer Python 3, sem outra biblioteca:
+Cada SKILL.md traz o método e remete aos arquivos da pasta `references`, que o assistente lê só quando a tarefa pede, e à pasta `scripts`, com dois programas: o `conferir_quadro_de_prova.py`, que confere o quadro em que a peça confronta a frase da decisão com o trecho do documento do processo, e o `conferir_peca_stf.py`, descrito adiante. O primeiro exige a pasta dos textos extraídos dos autos e reprova a linha sem as cinco colunas, sem aspas, sem o nome do arquivo e a página, ou cujo trecho não está, palavra por palavra, no arquivo e na página indicados. O código de saída 0 só atesta essa coincidência: o programa não lê sentido, não decide se o julgador errou e não dispensa a leitura integral, a segunda leitura independente e a revisão do advogado. O ensaio `tests/teste_regressao.py` reúne os casos de ataque já conhecidos e roda a cada alteração do programa. O programa requer Python 3, sem outra biblioteca:
 
 ```
 python scripts/conferir_quadro_de_prova.py quadro.md --autos pasta_dos_textos_extraidos
 ```
 
-O programa está nas duas pastas, em cópias idênticas, para que cada skill funcione sozinha quando instalada sem a outra.
+A pasta `scripts` traz também, desde a versão 1.4.0, o programa `conferir_peca_stf.py`, que lê a peça em Markdown e aponta onde reler: as fórmulas com que a parte limita o que sustenta ou confessa a pesquisa que não fez, os títulos de mérito sem dispositivo da Constituição, os trechos repetidos entre seções, o capítulo de direitos humanos que falta, a seção que termina em quadro, os trechos da versão anterior que não estão na nova e, na seção 7, cada precedente citado, comparado com `references/precedentes-lidos.md`, a lista dos precedentes lidos por inteiro, com o uso e o limite de cada um. O precedente que não consta da lista lê-se no inteiro teor antes de a peça sair. O programa não decide nada e requer só Python 3. Com a opção `--so-precedentes`, roda apenas a conferência dos precedentes, que serve também ao agravo interno, ao agravo do art. 1.042 e à reclamação:
+
+```
+python scripts/conferir_peca_stf.py peca.md versao_anterior.md
+python scripts/conferir_peca_stf.py --so-precedentes peca.md
+```
+
+Os dois programas e a lista dos precedentes estão nas duas pastas, em cópias idênticas, para que cada skill funcione sozinha quando instalada sem a outra.
 
 ## Sigilo dos autos
 
-O programa roda só no computador de quem o usa: lê o quadro e a pasta dos textos extraídos dos autos, não grava nem altera arquivo, não se conecta à internet e não envia a ninguém o conteúdo do processo. O que o assistente de inteligência artificial faz com os autos que recebe depende do serviço contratado e da configuração da conta, e não destas skills; quem trabalha com processo sob Segredo de Justiça confere essas condições antes de entregar os autos ao assistente.
+Os dois programas rodam só no computador de quem os usa: lêem o quadro, a peça e a pasta dos textos extraídos dos autos, não gravam nem alteram arquivo, não se conectam à internet e não enviam a ninguém o conteúdo do processo. O que o assistente de inteligência artificial faz com os autos que recebe depende do serviço contratado e da configuração da conta, e não destas skills; quem trabalha com processo sob Segredo de Justiça confere essas condições antes de entregar os autos ao assistente.
 
 ## Versões
 
-O arquivo `CHANGELOG.md` registra, por versão, a data, o que mudou nas skills e no programa e a data em que as fontes foram relidas.
+O arquivo `CHANGELOG.md` registra, por versão, a data, o que mudou nas skills e nos programas e a data em que as fontes foram relidas.
 
 ## Como instalar
 
