@@ -1,11 +1,11 @@
 ---
 name: recurso-extraordinario-stf-cordioli
-description: Redigir, revisar e formatar recurso extraordinário ao STF (art. 102, III, CR) e contra-razões de RE. Acionar em RE, razões de RE, repercussão geral, prequestionamento, Temas 181, 339 e 660, precedentes dos Ministros, Direitos Humanos, decisão que declara fato que o processo desmente, quadro de prova, docx em papel timbrado.
+description: Redigir, revisar e formatar recurso extraordinário ao STF (art. 102, III, CR) e contra-razões de RE. Acionar em RE, razões de RE, repercussão geral, prequestionamento, Temas 181, 339, 660 e 895, precedentes dos Ministros, Direitos Humanos, decisão que declara fato que o processo desmente, quadro de prova, preparo do RE desde a petição inicial e a apelação, negativa de seguimento por tema, agravo interno e reclamação ao STF, docx em papel timbrado.
 license: CC-BY-4.0
 compatibility: Python 3 para scripts/conferir_quadro_de_prova.py.
 metadata:
   author: Fernando Cordioli Garcia
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Recurso extraordinário ao Supremo Tribunal Federal — método
@@ -14,7 +14,7 @@ metadata:
 
 Autor: Fernando Cordioli Garcia; licença Creative Commons Atribuição 4.0 Internacional (arquivo LICENSE do repositório).
 
-**Quando se aplica:** a todo recurso extraordinário — RE — ao STF, às contra-razões de RE e à petição dirigida ao Relator do RE. O agravo contra a inadmissão do RE (art. 1.042 do CPC) segue a `agravo-re-stf-cordioli`, publicada no mesmo repositório.
+**Quando se aplica:** a todo recurso extraordinário — RE — ao STF, às contra-razões de RE e à petição dirigida ao Relator do RE. O agravo contra a inadmissão do RE (art. 1.042 do CPC) segue a `agravo-re-stf-cordioli`, publicada no mesmo repositório; o agravo interno e a reclamação contra a negativa de seguimento por tema seguem o § 12 desta skill, com o mesmo texto naquela. Aplica-se também à petição inicial, à apelação e ao recurso ordinário de causa que possa chegar ao Supremo (§ 11).
 
 **Lê-se junto com:** a `agravo-re-stf-cordioli` (leitura dos autos, súmulas defensivas, fontes abertas) e o arquivo `references/discurso-juridico.md` desta skill (oração, conjugação, voz e posição da parte). No que é próprio do RE, vale esta skill. A ortografia dos arquivos é a anterior ao Acordo Ortográfico de 1990 (idéia, seqüência, vôo); a peça pode seguir a ortografia que o signatário adotar.
 
@@ -27,7 +27,7 @@ Autor: Fernando Cordioli Garcia; licença Creative Commons Atribuição 4.0 Inte
 1. **Os fatos.** Ler por inteiro as peças de origem em que a parte expôs os fatos (a petição inicial e o recurso julgado pelo acórdão recorrido) e listar, com a folha, o que o julgador fez contra esses fatos. O que fixa a discussão são os fatos.
 2. **A pergunta constitucional.** Escrever em uma frase o ato do julgador, o dispositivo da CR que ele contraria e o resultado pedido ao STF.
 3. **O que o STF diz.** Levantar, sobre cada dispositivo da CR invocado e sobre cada pressuposto que a peça terá de vencer, as súmulas, as súmulas vinculantes, os temas de repercussão geral e os precedentes dos Ministros que compõem o STF na data da redação, com o trecho que diz o que o pressuposto é e o que não é. Precedente de Ministro aposentado só entra quando não houver de Ministro atual. A composição do Plenário e das Turmas se lê no portal do STF.
-4. **As exigências do instituto.** Só então: todos os fundamentos suficientes do acórdão recorrido, com a folha; o lugar em que cada dispositivo da CR foi suscitado e decidido; prazo, preparo ou gratuidade; e a ficha de entrega (`entrega_<peça>.md`: a norma vigente do Tribunal, o sistema que recebe a peça, com os formatos e os limites de tamanho que aceita, o ensaio real de envio, a via alternativa para cada recusa, o cronograma contado da hora-limite para trás e a forma de referência escolhida).
+4. **As exigências do instituto.** Só então: todos os fundamentos suficientes do acórdão recorrido, com a folha; o tema que o tribunal recorrido aplicará a cada dispositivo invocado (§ 12); o lugar em que cada dispositivo da CR foi suscitado e decidido; prazo, preparo ou gratuidade; e a ficha de entrega (`entrega_<peça>.md`: a norma vigente do Tribunal, o sistema que recebe a peça, com os formatos e os limites de tamanho que aceita, o ensaio real de envio, a via alternativa para cada recusa, o cronograma contado da hora-limite para trás e a forma de referência escolhida).
 
 ## 2. Estrutura da peça
 
@@ -87,7 +87,7 @@ Contagem de decisões só entra quando mede a mesma questão do recurso, e a pe�
 
 ## 3. O que o STF diz sobre cada pressuposto: textos lidos na fonte
 
-O texto das Súmulas 279 a 284, 356, 399, 400 e 636, dos Temas 181, 339 e 660 e dos precedentes sobre premissa de fato equivocada, e a regra da última instância e da interposição do RE ao mesmo tempo que o recurso especial, com a data da leitura de cada um, está em `references/pressupostos-stf.md`. Ler antes de redigir o cabimento e cada seção de mérito.
+O texto das Súmulas 279 a 284, 356, 399, 400 e 636, dos Temas 181, 339, 660 e 895 e dos precedentes sobre premissa de fato equivocada, e a regra da última instância e da interposição do RE ao mesmo tempo que o recurso especial, com a data da leitura de cada um, está em `references/pressupostos-stf.md`. Ler antes de redigir o cabimento e cada seção de mérito.
 
 ## 4. Redação: a peça é oratória da parte
 
@@ -127,6 +127,8 @@ O arquivo-fonte único, o gerador, o que ele aplica, a conferência visual do PD
 8. Rodou o passe de revisão do § 14.14 de `references/discurso-juridico.md`, e cada trecho entre aspas foi conferido, palavra por palavra, contra o texto da fonte.
 9. O PDF foi olhado (§ 6, item 4).
 10. Cada afirmação de que a decisão atacada declara fato que o processo não contém tem linha aprovada no quadro de prova, e as nove travas do § 10 foram cumpridas.
+11. Sob cada dispositivo da Constituição invocado há o parágrafo que diz por que o tema correspondente não alcança o caso, com a alínea por extenso (§ 12).
+12. A resposta ao titular diz o que acontece se o tribunal negar seguimento por tema: o agravo interno, a reclamação, os prazos e a chance medida (§ 12).
 
 **Mecanismo.** Os itens 1 a 6 se conferem por busca no texto, ocorrência por ocorrência; a busca aponta onde reler e não decide nada.
 
@@ -141,6 +143,22 @@ Vale a seção "Fontes, crédito e tendência" da `agravo-re-stf-cordioli`. A pe
 ## 10. Decisão que declara o que impede o julgamento do mérito: só se aponta com prova
 
 O método, os dois quadros e as nove travas de segurança estão em `references/decisao-que-impede-o-merito.md`, e o conferidor do quadro é `scripts/conferir_quadro_de_prova.py`. Ler em toda peça que ataca decisão que não julgou o mérito: não conhecimento, inadmissão, negativa de seguimento, recurso julgado prejudicado, extinção sem resolução do mérito.
+
+## 11. O recurso extraordinário prepara-se desde a petição inicial e a apelação
+
+**Quando se aplica:** à petição inicial, à contestação, à apelação, ao recurso ordinário e aos embargos de declaração de causa que possa chegar ao Supremo, e à resposta ao titular que avalia um caso antes do recurso extraordinário.
+
+**Ação exigida:** ler `references/preparo-desde-a-origem.md` antes de redigir essas peças e rodar a conferência do § 6 dele. O essencial: a jurisprudência defensiva já se forma entre o juiz de primeiro grau e o tribunal, de modo que se mede, antes de apelar, como o tribunal do caso deixa de conhecer do recurso do mesmo tipo; a garantia constitucional põe-se como tal desde a primeira peça, com o dispositivo e o pedido de decisão expressa, e não como má aplicação da lei processual; o endereço da parte, a procuração, o substabelecimento e o aviso de recebimento de cada intimação ficam nos autos de cada instância; e o fato que o julgador pode afirmar contra os autos aponta-se desde logo com o documento e a folha.
+
+**Por quê:** o Supremo trata como infraconstitucional a discussão dos pressupostos de admissibilidade de recurso de outro tribunal (Tema 181) e a inafastabilidade quando há óbice processual (Tema 895), de modo que o caso encerrado na origem por defeito processual chega a ele fechado, sem que o recurso extraordinário redigido no fim possa reabrir o que a apelação deixou de fazer.
+
+## 12. Negativa de seguimento por tema: o recurso extraordinário prevê o agravo interno e a reclamação
+
+**Quando se aplica:** à redação do recurso extraordinário, que antecipa a negativa, e à decisão da Presidência ou da Vice-Presidência do tribunal recorrido que nega seguimento com base em tema de repercussão geral (art. 1.030, inc. I, alínea "a", do CPC).
+
+**Ação exigida:** sob cada dispositivo da Constituição invocado, o recurso traz o parágrafo que diz por que o tema correspondente não alcança o caso (art. 93, inc. IX, e Tema 339; art. 5º, incs. LIV e LV, e Tema 660; art. 5º, inc. XXXV, e Tema 895; admissibilidade de recurso de outro tribunal e Tema 181), com a alínea por extenso e a competência ou a garantia que ela dá. Recebida a negativa, ler `references/negativa-de-seguimento-e-reclamacao.md` e seguir o caminho inteiro: agravo interno conhecido, com um capítulo por tema e sem copiar o recurso; nenhum embargo de declaração; reclamação só com paradigma de repercussão geral reconhecida, por desacordo manifesto, escrita antes da sessão e protocolada antes do quinto dia útil depois da publicação do acórdão do agravo interno.
+
+**Por quê:** contra a negativa por tema não cabe o agravo do art. 1.042, e a reclamação exige o agravo interno conhecido e julgado, de modo que o erro em qualquer passo fecha o Supremo. A mesma regra está, com o mesmo texto, na `agravo-re-stf-cordioli`.
 
 ## Primeira leitura: a de quem nada sabe
 
